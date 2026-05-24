@@ -1,0 +1,30 @@
+A printable A4 portrait infographic poster (1:1.414 aspect ratio), designed as a horizontal timeline-led step poster. A continuous timeline graphic runs across all three protocol steps, visually connecting them as a journey from week 0 to week 14+. Each step sits on the timeline with its own supporting Kurzgesagt-style diagram.
+
+Style: editorial Kurzgesagt infographic — flat 2D illustration, vibrant flat colour fields, gentle gradients, clean confident typography, generous whitespace, vector-style. Inspired by long-form data journalism graphics from Pitch Interactive or Reuters Graphics.
+
+Brand palette: cream paper background (hex #FBF8F1), deep ink navy (hex #0E1B2C), rust/terracotta (hex #C2532F), warm golden yellow (hex #D9A23A), sage teal (hex #4A7C7E). Typography: clean sans-serif throughout, confident hierarchy, all text crisp.
+
+LAYOUT:
+
+1. TOP BAND (~8%) — Small rust label "PATTERN 4 OF 10" in widely letter-spaced small-caps. Large bold dark-navy serif "High Dose Sulfur" on one line, smaller "(MSM protocol)" in italic deep navy on a second line.
+
+2. TIMELINE GRAPHIC (~55%) — A horizontal timeline bar runs across the full width of the poster, segmented into three coloured zones representing the three phases: rust (titration, weeks 0-6), golden (target dose, weeks 6-14), sage teal (co-factor support, runs throughout). Week markers along the bar (0, 3, 6, 10, 14+). Above each zone sits a Kurzgesagt-style small icon-diagram relevant to that phase: a friendly stylised hourglass with white sand falling, slightly tilted, in deep navy and rust colours, above the rust zone (represents the slow titration time, NOT a dose) — this icon must contain NO text, NO numbers, NO labels of any kind, NO measuring spoons, NO dose progression imagery. Above the golden zone: a glass of orange juice with white powder being stirred in by a spoon — this icon must also contain NO text, NO numbers, NO labels. Above the sage zone: two small supplement bottles labeled "Mo" and "Se" — these two letters on the bottles are the ONLY text permitted anywhere in the three icon area. Below each zone sits the protocol detail text in clean typography:
+
+   Below rust zone: "STEP 1 · TITRATION" small-caps in rust, "Ramp up" in bold dark-navy, "Start 1.25 g (½ tsp) daily. Increase by ½ tsp every 3 to 7 days until 10 g, then ramp faster to 30 g. 3 to 6 weeks total. Source: Dr. Kathleen Janel, ND."
+
+   Below golden zone: "STEP 2 · TARGET DOSE" small-caps in golden, "30 g daily" in bold dark-navy, "MSM powder dissolved in juice, taken at or between meals, all at once or divided. Hold at 30 g/day for 8 weeks. Source: gijanel.com HDS protocol."
+
+   Below sage zone: "STEP 3 · CO-FACTORS" small-caps in teal, "Mo + Se support" in bold dark-navy, "Molybdenum and selenium co-factors throughout. Soft-food diet initially, gradual reintroduction of whole-food sulfur sources. Source: Janel HDS protocol."
+
+3. RESEARCH BOX (~15%) — Pale blue-grey background with rust left-stripe. Heading "WHAT THE RESEARCH SAYS" in small-caps bold dark navy. Three bullets:
+   - "MSM has peer-reviewed research at 1.5 to 6 g daily for osteoarthritis and exercise recovery — but NOT at 30 g daily for SIBO."
+   - "No RCTs at this dose. The case rests on Dr. Janel's 25 years of clinical use and a substantial r/SIBO adherent base."
+   - "Community-credited especially for hydrogen-sulfide-dominant SIBO where standard antimicrobials underperform."
+
+4. CAUTIONS BOX (~12%) — Pale pink background, red left-stripe. "CAUTIONS AND INTERACTIONS" heading. Body: "30 g daily is 10 to 30 times standard MSM supplement dosing. Side-effects include headaches, flushing, nausea, fatigue (transient sulfur intolerance) and Herxheimer reaction. May interact with anticoagulants. Pregnancy contraindication. No safety data from controlled trials at this dose. Dr. Janel sells the branded product (GI Janel One Powder); generic MSM plus molybdenum plus selenium achieves the same protocol cheaper."
+
+5. FOOTER (~5%) — Thin rule above. Constellation mark icon (network of 7 connected dots) on left. Centre "PATTERN ATLAS — EDUCATIONAL. NOT MEDICAL ADVICE. CONSULT YOUR DOCTOR." in small grey small-caps. Right "patternatlas.press/sibo".
+
+CRITICAL: every word, number, dose, brand name rendered CORRECTLY. No misspellings. All numbers exact: 4, 10, 1.25, 3, 7, 10, 30, 14, 6, 8, 1.5, 6, 25. All units (g, tsp, weeks, days, percent) exactly as specified. Drug names "MSM", "Molybdenum", "Selenium", "GI Janel One Powder" must be correct.
+
+Format: A4 portrait, edge-to-edge, ready to print. Journey-as-timeline visual metaphor.

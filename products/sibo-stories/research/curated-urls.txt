@@ -1,0 +1,97 @@
+# SIBO Pattern Atlas — curated source URLs
+#
+# These are the highest-upvoted recovery threads from r/SIBO top-of-all-time,
+# seeded before Phase 1 of the research workflow. Expect this list to grow to
+# 80-150 URLs once Perplexity Phase 1 surfaces additional high-signal sources
+# (other subreddits, blog testimonials, YouTube recovery interviews, etc.).
+#
+# Lines starting with # are ignored when batched. Blank lines too.
+#
+# Batch-fetch all:
+#   grep -v '^#' products/sibo-stories/research/curated-urls.txt | \
+#     grep -v '^$' | while read url; do
+#       node tools/fetch-reddit-story.mjs "$url" \
+#         --out products/sibo-stories/research/source-notes/
+#       sleep 2
+#     done
+#
+# After fetch, every URL produces one markdown file in source-notes/
+# (gitignored). The .md filenames are <reddit-post-id>-<slug>.md.
+
+# --- r/SIBO top-of-all-time (seeded 2026-05-23) ---
+
+# Full recovery video story (967 upvotes)
+https://www.reddit.com/r/SIBO/comments/wcuxyz/made_a_video_about_my_sibo_experience_and_full/
+
+# r/SIBO STICKY: summary/diagnosis/treatment (837 upvotes) — useful for vocabulary + glossary
+https://www.reddit.com/r/SIBO/comments/bf4s13/sticky_sibo_summary_symptoms_diagnosis_treatment/
+
+# Pattern 6 candidate: "wasn't actually SIBO — it was my thyroid"
+# (668 upvotes, validates the diagnostic-correction pattern + autoimmune-driven pattern)
+https://www.reddit.com/r/SIBO/comments/1otxsul/my_sibo_wasnt_actually_sibo_it_was_my_thyroid_the/
+
+# Recovery story: "accidentally cured" (583 upvotes)
+https://www.reddit.com/r/SIBO/comments/1qjmr4r/how_i_accidentally_cured_my_sibo_for_good_i_had/
+
+# Kefir + celery juice recovery (491 upvotes) — Pattern 5 / 9 candidate
+# Read critically — single-anecdote n=1, popular but not research-grounded
+https://www.reddit.com/r/SIBO/comments/14vvq7y/i_cured_my_sibo_with_kefir_and_celery_juice_i/
+
+# Long-term remission story: 3.5 years SIBO free (454 upvotes)
+https://www.reddit.com/r/SIBO/comments/jtfn7t/35_years_sibo_free/
+
+# Pattern 6 candidate: "I finally have a diagnosis (it isn't SIBO)" (444 upvotes)
+https://www.reddit.com/r/SIBO/comments/1hjvqwz/i_finally_have_a_diagnosis_it_isnt_sibo/
+
+# --- MSM / High Dose Sulfur (HDS) cluster — Pattern 9 ---
+# Surfaced via r/SIBO search 2026-05-24. Lots of independent adherent threads,
+# multi-month update series, hydrogen-sulfide-specific successes. See
+# research/source-notes/blog-gijanel-sulfur-deficiency.md for protocol detail.
+
+# Seminal r/SIBO MSM thread (2020 — the one that introduced HDS to the sub)
+https://www.reddit.com/r/SIBO/comments/jyqayk/msm_high_dose_sulfur/
+
+# 1-month MSM update (336 comments — substantial community discussion)
+https://www.reddit.com/r/SIBO/comments/1heaym5/update_after_1_month_on_msm_closest_ive_been_to/
+
+# Multi-month MSM update series (same author, methane-dominant case)
+https://www.reddit.com/r/SIBO/comments/1hz3k46/update_2_months_on_high_dose_msm_keeps_getting/
+https://www.reddit.com/r/SIBO/comments/1it76no/3_months_on_msm_high_dosing_update_taking_a_break/
+https://www.reddit.com/r/SIBO/comments/1koyb3m/4th_update_on_high_dose_msm_protocol/
+https://www.reddit.com/r/SIBO/comments/1r0mwtr/high_dose_msm_10_months_since_resumed_5th_update/
+
+# "Cured" testimonials citing MSM
+https://www.reddit.com/r/SIBO/comments/1taj8og/cured_sibo_wmsmwhew/
+https://www.reddit.com/r/SIBO/comments/1ah7015/a_message_of_hope_for_resolving_sibo_high_dose/
+https://www.reddit.com/r/SIBO/comments/1p03ijx/msm_working_for_methane/
+https://www.reddit.com/r/SIBO/comments/1gu9xfs/so_msm_seems_to_be_amazing_for_my_dysbiosis/
+
+# Protocol-discussion threads
+https://www.reddit.com/r/SIBO/comments/1q0qnw7/msm_protocol_anyone/
+https://www.reddit.com/r/SIBO/comments/1gj3jxa/high_dose_msm_protocol/
+
+# GI Janel-specific commentary
+https://www.reddit.com/r/SIBO/comments/1q5z6vh/has_anyone_used_gi_janel/
+https://www.reddit.com/r/SIBO/comments/1ro4oub/gi_janel_was_a_life_saver/
+
+# --- Other high-engagement threads worth fetching for broader corpus ---
+
+# Generic SIBO success stories (high engagement, multi-pattern signal)
+https://www.reddit.com/r/SIBO/comments/1m2d7ed/my_ibs_is_fully_cured_and_i_know_exactly_why_and/
+https://www.reddit.com/r/SIBO/comments/1ld5bhk/the_incomplete_guide_to_fixing_your_root_cause/
+
+# H2S subtype specifically (overlaps with Pattern 9 MSM use)
+https://www.reddit.com/r/SIBO/comments/1muqexj/h2s_resolved_it_was_partly_genetics_all_along/
+https://www.reddit.com/r/SIBO/comments/1jop1u2/success_story_hydrogen_hydrogen_sulfide_methane/
+
+# Novel-protocol signal (potential 11th pattern: GLP-1 agonist effect on SIBO)
+https://www.reddit.com/r/SIBO/comments/1rcm6k1/retatutride_completely_stopped_my_sibo/
+
+# --- TODO: add after expanding corpus ---
+# - r/SIBO top-of-year threads (different from top-of-all-time)
+# - r/IBS threads about SIBO overlap
+# - r/IBD threads on Crohn's + SIBO comorbidity
+# - r/Hashimotos threads on thyroid + SIBO link (validates Pattern 8)
+# - Long-COVID SIBO threads (potential 11th pattern candidate alongside retatutride)
+# - Blog testimonials: Allison Siebecker patient testimonials, Pimentel patient features
+# - YouTube transcripts: Dr Pimentel patient interviews, Dr Siebecker podcast episodes

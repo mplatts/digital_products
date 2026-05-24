@@ -1,0 +1,30 @@
+A printable A4 portrait infographic poster (1:1.414 aspect ratio), designed step-led — the protocol steps are the primary visual, each supported by its own small Kurzgesagt-style icon-diagram. No giant hero illustration.
+
+Style: clean information-design poster in the Kurzgesagt animation studio style — flat 2D illustration, vibrant flat colour fields, friendly geometric shapes, gentle gradients, no realistic textures, vector-style precision, generous whitespace.
+
+Brand palette: cream paper background (hex #FBF8F1), deep ink navy text (hex #0E1B2C), rust/terracotta accent (hex #C2532F), warm golden yellow (hex #D9A23A), sage teal (hex #4A7C7E). Typography: clean modern sans-serif (Inter or similar), confident hierarchy. All text crisp, fully readable, correctly spelled.
+
+LAYOUT (top to bottom):
+
+1. TOP BAND (~8% of height) — Small rust-coloured label "PATTERN 1 OF 10" in widely letter-spaced small-caps. Below it, large bold dark-navy serif heading "Antimicrobial, then maintenance" on two lines.
+
+2. THREE STEP PANELS (~55% of height) — Three full-width horizontal panels stacked vertically. Each panel: on the LEFT side, a Kurzgesagt-style small flat-illustrated icon-diagram about 80mm square; on the RIGHT side, the step content (phase tag + protocol name + dose + source) in clean typography.
+
+   Step 1 panel: cream background, rust top-border. Icon = a stylised friendly pill capsule (rust + cream colour) with a small surprised bacterial creature next to it. Right side text: small-caps rust label "STEP 1 · KILL PHASE", below it bold dark-navy "Rifaximin", below: "550 mg three times daily, 14 days. Prescription antibiotic. Source: Pimentel 2011, NEJM."
+
+   Step 2 panel: cream background, golden top-border. Icon = a stylised friendly plate of food with small fruits and grains, in warm golden colours. Right side text: small-caps gold label "STEP 2 · DIET PHASE", below it bold dark-navy "Low-FODMAP", below: "6 to 8 weeks elimination, then 8 to 12 weeks structured reintroduction. Monash University research."
+
+   Step 3 panel: cream background, sage teal top-border. Icon = a stylised friendly moon-and-clock symbol (calm teal colours) representing nightly maintenance dosing. Right side text: small-caps teal label "STEP 3 · MAINTENANCE", below it bold dark-navy "Prokinetic", below: "Prucalopride 1 mg, erythromycin 50 mg, or LDN 2.5 to 4.5 mg nightly. Ongoing. Pimentel 2016."
+
+3. RESEARCH BOX (~15% of height) — Pale blue-grey background, rust left-stripe. Heading "WHAT THE RESEARCH SAYS" in small-caps bold dark navy. Three bullets:
+   - "40 to 60 percent breath-test normalisation in the Pimentel 2011 TARGET trials."
+   - "35 to 45 percent relapse within twelve months without a maintenance protocol."
+   - "The maintenance layer is the difference between patients who relapse and patients who don't."
+
+4. CAUTIONS BOX (~10% of height) — Pale pink background, red left-stripe. Heading "CAUTIONS AND INTERACTIONS" in small-caps bold dark red. Body in dark navy: "Rifaximin is prescription-only. Herbal alternatives interact with diabetic medication and anticoagulants. Prokinetics are off-label for SIBO. Not for IBD, coeliac, post-bariatric, or pregnancy without clinician oversight."
+
+5. FOOTER BAND (~5% of height) — Thin horizontal rule above. Small constellation mark (network of 7 connected dots) on left. Centre: small grey small-caps "PATTERN ATLAS — EDUCATIONAL. NOT MEDICAL ADVICE. CONSULT YOUR DOCTOR." Right: small grey "patternatlas.press/sibo".
+
+CRITICAL: every word, number, dose, and brand name must be rendered CORRECTLY. No misspellings, no garbled letters, no invented text. All numbers (550, 14, 6, 8, 12, 1, 50, 2.5, 4.5, 40, 60, 35, 45) and units (mg, weeks, percent) exactly as specified.
+
+Format: A4 portrait, single complete poster, edge-to-edge, ready to print. Information-design clarity, not slide-deck.

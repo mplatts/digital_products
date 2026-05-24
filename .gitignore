@@ -1,0 +1,41 @@
+# Env files — never commit real keys
+.env
+.env.local
+.env.*.local
+
+# Node
+node_modules/
+*.log
+.DS_Store
+
+# Build output (per-product Next.js apps)
+.next/
+.vercel/
+dist/
+build/
+out/
+
+# Editor
+.idea/
+.vscode/
+
+# Generated PDFs / large media (commit selectively per product)
+*.pdf.tmp
+
+# Per-book source notes (private research material — never commit)
+# Pattern Atlas research workflow: see shared/RESEARCH-WORKFLOW.md
+products/*/research/source-notes/
+
+# Typst working artifacts (single-page PNG previews from compile output)
+shared/preview-*.png
+products/*/product/preview-*.png
+
+# Loop state — these ARE committed by the cron, but local dry-runs can leak.
+# Override per-file with `git add -f` if you intentionally want a snapshot in.
+products/*/state/dry-run/
+products/*/state/heartbeat.json
+
+# OS / tooling cruft
+*.swp
+.tsbuildinfo
+next-env.d.ts

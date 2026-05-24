@@ -1,0 +1,11 @@
+A flat 2D illustration in the iconic Kurzgesagt animation studio style — vibrant flat colour fields, friendly geometric shapes, gentle gradients, no realistic textures, no photography, vector-style precision, generous negative space, information-graphic clarity.
+
+Subject: a stylised small intestine drawn as a friendly looping coil shape, viewed from a slightly elevated 3/4 angle. Three coloured zones run along the intestine's length representing a treatment sequence — zone one in warm rust/terracotta (the antimicrobial kill phase), zone two in warm cream/golden yellow (the dietary reintroduction phase), zone three in calm sage teal (the long-term maintenance phase). Each zone has a small friendly bacterial cell character with simple round eyes: in zone one the cell looks surprised, in zone two the cell looks calmer, in zone three the cell looks settled and content.
+
+Composition: centred and horizontal, the intestine loop spanning roughly 80% of the canvas width. Background is a deep navy-ink colour, hex #0E1B2C. Subtle decorative geometric elements (small circles, dots, simple icons of a pill, a leaf, a moon for night/maintenance) accent the corners in muted versions of the zone colours.
+
+Style anchors: Kurzgesagt. Carl Sagan's Cosmos animations. Calm scientific information design. Flat illustration with very subtle gradient softening. No outlines around shapes, or very thin clean ones.
+
+Critical constraints — ABSOLUTELY NO TEXT, NO LETTERS, NO NUMBERS, NO LABELS anywhere in the image. No typography of any kind. Pure illustration only — text will be added separately via the page layout. Composition should leave space at top and bottom (clean edges) where typography can sit comfortably outside the image.
+
+Format: square 1:1, suitable for use as the top hero illustration on a printable A4 protocol poster.

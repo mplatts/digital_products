@@ -1,0 +1,49 @@
+@import "tailwindcss";
+
+@theme {
+  --color-background: oklch(0.98 0.005 80);
+  --color-foreground: oklch(0.22 0.02 80);
+  --color-muted: oklch(0.94 0.01 80);
+  --color-muted-foreground: oklch(0.45 0.02 80);
+  --color-accent: oklch(0.55 0.13 35);
+  --color-accent-foreground: oklch(0.99 0 0);
+  --color-border: oklch(0.88 0.01 80);
+  --color-ring: oklch(0.55 0.13 35);
+
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-serif: "Source Serif Pro", ui-serif, Georgia, serif;
+
+  --radius: 0.625rem;
+
+  --shadow-card: 0 1px 2px 0 rgb(0 0 0 / 0.04), 0 1px 3px 0 rgb(0 0 0 / 0.06);
+}
+
+@layer base {
+  html {
+    -webkit-text-size-adjust: 100%;
+    text-rendering: optimizeLegibility;
+  }
+
+  body {
+    background-color: var(--color-background);
+    color: var(--color-foreground);
+    font-family: var(--font-sans);
+    line-height: 1.6;
+  }
+
+  ::selection {
+    background: var(--color-accent);
+    color: var(--color-accent-foreground);
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--color-ring);
+    outline-offset: 2px;
+  }
+}
+
+@layer components {
+  .prose-narrow {
+    max-width: 65ch;
+  }
+}

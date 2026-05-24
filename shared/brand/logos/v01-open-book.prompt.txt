@@ -1,0 +1,11 @@
+A minimalist logo mark for "Pattern Atlas" — a publishing brand for chronic-illness recovery atlases.
+
+Concept: a stylised open book viewed from a slightly elevated angle, with subtle topographic contour lines emerging from its pages, as if the book is a map. The contour lines should be delicate, organic, suggesting that the book contains a map of paths.
+
+Style: vector flat 2D illustration, single icon mark (NO TEXT, NO LETTERS, NO WORDMARK). Confident clean lines, slight geometric simplification, no realistic textures. Designed to work at small sizes (16-32pt) and scale up cleanly. Should read as a single recognizable symbol from across a room.
+
+Composition: centered in a square 1024x1024 canvas. The icon occupies roughly the center 60% of the canvas with generous breathing room around it. White background. Dark ink navy color (#0E1B2C) for the icon line work — clean, confident strokes.
+
+Style anchors: Penguin Books colophon. Pelican Books mark. New York Review of Books mark. Random House mark. Faber & Faber mark. Minimalist publishing-house design — confident, distinctive, recognizable at small sizes. NOT Silicon Valley tech startup style. NOT cartoonish. NOT clipart. NOT a generic book emoji.
+
+CRITICAL: absolutely no text, no letters, no numbers, no wordmark, no fake words anywhere in the image. Just the icon mark itself, alone in space.

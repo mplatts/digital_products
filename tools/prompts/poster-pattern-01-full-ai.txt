@@ -1,0 +1,43 @@
+A printable A4 portrait infographic poster, designed in the iconic Kurzgesagt animation studio style — flat 2D illustration with vibrant flat colour fields, friendly geometric shapes, gentle gradients, no realistic textures, no photography, vector-style precision, generous negative space, information-graphic clarity, no outlines (or very thin clean ones).
+
+Brand palette: deep ink navy background sections (hex #0E1B2C), warm cream paper (hex #FBF8F1), rust/terracotta accent (hex #C2532F), warm golden yellow (hex #D9A23A), calm sage teal (hex #4A7C7E). Typography: clean modern sans-serif throughout (Inter or similar). All text crisp, fully readable, correctly spelled, no garbled letters, no fake text.
+
+POSTER LAYOUT (top to bottom):
+
+1. TOP BAND (~10% of height) — Cream background.
+   Left side: small rust-coloured label reading "PATTERN 1 OF 10" in widely letter-spaced small-caps.
+   Below the label, large bold dark-navy serif heading reading "Antimicrobial, then maintenance" on two lines.
+
+2. HERO ILLUSTRATION BAND (~35% of height) — Deep ink navy background.
+   A stylised small intestine drawn as a friendly looping coil, viewed at a 3/4 angle. Three coloured zones run along its length: zone 1 in rust/terracotta, zone 2 in warm golden yellow, zone 3 in calm sage teal. Each zone has a small friendly bacterial cell character with simple round eyes — surprised in zone 1, calm in zone 2, content in zone 3. Subtle decorative geometric elements (small circles, dots, simple icons of a pill, a leaf, a moon) accent the corners.
+
+3. THREE-COLUMN PROTOCOL STEPS (~20% of height) — Cream background.
+   Three equal-width cards side by side, each with a rust-coloured top stripe.
+
+   Card 1 — small-caps tag "STEP 1 · KILL" in rust above the card title "Rifaximin" in bold dark navy, below: "550 mg three times daily, 14 days. Prescription. Pimentel 2011, NEJM."
+
+   Card 2 — small-caps tag "STEP 2 · DIET" in rust above card title "Low-FODMAP" in bold dark navy, below: "6 to 8 weeks elimination, then 8 to 12 weeks structured reintroduction. Monash University research."
+
+   Card 3 — small-caps tag "STEP 3 · MAINTENANCE" in rust above card title "Prokinetic" in bold dark navy, below: "Prucalopride 1 mg, erythromycin 50 mg, or LDN 2.5 to 4.5 mg nightly. Ongoing. Pimentel 2016."
+
+4. RESEARCH BOX (~15% of height) — Pale blue-grey background, rust left stripe.
+   Heading "WHAT THE RESEARCH SAYS" in small-caps bold dark navy.
+   Three bullet points in dark navy body text:
+   - "40 to 60 percent breath-test normalisation in the Pimentel 2011 TARGET trials."
+   - "35 to 45 percent relapse within twelve months without a maintenance protocol."
+   - "The maintenance layer is the difference between patients who relapse and patients who don't."
+
+5. CAUTIONS BOX (~10% of height) — Pale pink background, red left stripe.
+   Heading "CAUTIONS AND INTERACTIONS" in small-caps bold dark red.
+   Body text in dark navy: "Rifaximin is prescription-only. Herbal alternatives interact with diabetic medication and anticoagulants. Prokinetics are off-label for SIBO. Not for IBD, coeliac, post-bariatric, or pregnancy without clinician oversight."
+
+6. FOOTER BAND (~5% of height) — Cream background, thin horizontal rule above.
+   Small constellation mark icon on the left (a network of 7 connected dots).
+   Centre text in small grey letter-spaced caps: "PATTERN ATLAS — EDUCATIONAL. NOT MEDICAL ADVICE. CONSULT YOUR DOCTOR."
+   Right side small grey text: "patternatlas.press/sibo"
+
+The overall composition should feel like a designed Kurzgesagt-influenced infographic poster, not a slide or a screenshot of an app. Strong typographic hierarchy. Confident colour blocking. Friendly but professional. The kind of poster a SIBO patient would happily print and pin to their fridge.
+
+CRITICAL TEXT CONSTRAINTS — every word, number, dose, and brand name above must be rendered CORRECTLY. No misspellings. No garbled letters. No fake or invented text anywhere. If a number cannot be rendered crisply, leave that area blank rather than guess. All numbers and units (mg, weeks, percent) must be exactly as specified.
+
+Format: A4 portrait aspect ratio (1:1.414). Final output as a single complete poster, edge-to-edge. No borders, no margins outside the brand colour blocks. Ready to print.

@@ -1,0 +1,30 @@
+A printable A4 portrait infographic poster (1:1.414 aspect ratio), designed in a mid-century modernist scientific poster aesthetic — bold geometric shapes, confident flat colour blocks, big confident typography, restrained illustration. Inspired by 1960s-70s scientific posters (think old Bell Labs, vintage National Geographic infographics, classic Penguin Education paperbacks). Step-led layout — three protocol steps are the primary visual content, each supported by an abstract geometric icon rather than a literal illustration.
+
+Style: modernist scientific information design. Strong grid. Bold sans-serif typography (Helvetica-ish or Inter-Bold). Geometric icons composed of circles, lines, squares — abstract rather than literal. Restrained colour palette. Confident negative space. No mascots, no playful elements. Disciplined.
+
+Brand palette: cream paper background (hex #FBF8F1), deep ink navy (hex #0E1B2C) for primary type and structural lines, rust/terracotta (hex #C2532F) as primary accent, warm golden (hex #D9A23A) and sage teal (hex #4A7C7E) as secondary accents.
+
+LAYOUT (strict grid):
+
+1. TOP BAND (~10%) — Cream background. Bold deep-navy horizontal rule across top. Small all-caps "PATTERN 1 / 10" in rust on the left. Large bold sans-serif "ANTIMICROBIAL, THEN MAINTENANCE" in deep navy spanning the full width. Another bold horizontal rule below.
+
+2. THREE STEP ROWS (~55%) — Three full-width horizontal rows, separated by thin hairline rules. Each row has a strict three-column grid: column 1 (~20% width) = the abstract geometric icon, column 2 (~25% width) = the step name and tag, column 3 (~55% width) = the protocol detail text.
+
+   Row 1: icon column has a deep-rust filled circle with a small deep-navy circle inside (representing a pill capsule abstractly). Name column: bold rust "01 · KILL" small-caps tag, "Rifaximin" in large bold deep-navy sans-serif. Detail column in deep navy: "550 mg three times daily, 14 days. Prescription antibiotic. Source: Pimentel 2011, NEJM."
+
+   Row 2: icon column has a golden filled triangle with three small dots inside (representing food groups abstractly). Name column: bold golden "02 · DIET" small-caps tag, "Low-FODMAP" in large bold deep-navy sans-serif. Detail column: "6 to 8 weeks elimination, then 8 to 12 weeks structured reintroduction. Monash University research."
+
+   Row 3: icon column has a sage-teal filled crescent with a small dot inside (representing nightly dosing abstractly). Name column: bold teal "03 · MAINTENANCE" small-caps tag, "Prokinetic" in large bold deep-navy sans-serif. Detail column: "Prucalopride 1 mg, erythromycin 50 mg, or LDN 2.5 to 4.5 mg nightly. Ongoing. Pimentel 2016."
+
+3. RESEARCH BOX (~15%) — Pale grey-blue background with rust left-stripe. Heading "WHAT THE RESEARCH SAYS" in bold small-caps. Three bullets:
+   - "40 to 60 percent breath-test normalisation in the Pimentel 2011 TARGET trials."
+   - "35 to 45 percent relapse within twelve months without a maintenance protocol."
+   - "The maintenance layer is the difference between patients who relapse and patients who don't."
+
+4. CAUTIONS BOX (~10%) — Pale pink background, red left-stripe. "CAUTIONS AND INTERACTIONS" heading. "Rifaximin is prescription-only. Herbal alternatives interact with diabetic medication and anticoagulants. Prokinetics are off-label for SIBO. Not for IBD, coeliac, post-bariatric, or pregnancy without clinician oversight."
+
+5. FOOTER (~5%) — Cream. Bold horizontal rule above. Constellation icon left. "PATTERN ATLAS — EDUCATIONAL. NOT MEDICAL ADVICE. CONSULT YOUR DOCTOR." centre. "patternatlas.press/sibo" right.
+
+CRITICAL: every word, number, dose, brand name rendered CORRECTLY. No misspellings.
+
+Format: A4 portrait, edge-to-edge, ready to print. Mid-century scientific authority.

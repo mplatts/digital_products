@@ -1,0 +1,47 @@
+{
+  "name": "acid-reflux-ebook-landing",
+  "version": "0.0.1",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint",
+    "typecheck": "tsc --noEmit",
+    "cron:dry-run": "tsx --env-file=.env.local scripts/cron-dry-run.ts"
+  },
+  "dependencies": {
+    "@hookform/resolvers": "^5.0.1",
+    "@react-email/components": "^0.4.0",
+    "@react-email/render": "^1.4.0",
+    "@vercel/analytics": "^1.5.0",
+    "@vercel/blob": "^1.1.0",
+    "clsx": "^2.1.1",
+    "next": "^16.0.0",
+    "posthog-js": "^1.211.0",
+    "posthog-node": "^4.10.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "react-hook-form": "^7.55.0",
+    "resend": "^4.6.0",
+    "stripe": "^18.1.0",
+    "tailwind-merge": "^3.3.0",
+    "yaml": "^2.7.0",
+    "zod": "^3.24.2"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4.1.0",
+    "@types/node": "^22.13.0",
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "eslint": "^9.20.0",
+    "eslint-config-next": "^16.0.0",
+    "postcss": "^8.5.0",
+    "tailwindcss": "^4.1.0",
+    "tsx": "^4.19.0",
+    "typescript": "^5.7.0"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}

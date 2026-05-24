@@ -1,0 +1,30 @@
+A printable A4 portrait infographic poster (1:1.414 aspect ratio), designed as a horizontal timeline-led step poster. A continuous timeline graphic runs across all three protocol steps, visually connecting them as a journey from week 0 to week 26+. Each step sits on the timeline with its own supporting Kurzgesagt-style diagram.
+
+Style: editorial Kurzgesagt infographic — flat 2D illustration, vibrant flat colour fields, gentle gradients, clean confident typography, generous whitespace, vector-style. Inspired by long-form data journalism graphics from Pitch Interactive or Reuters Graphics.
+
+Brand palette: cream paper background (hex #FBF8F1), deep ink navy (hex #0E1B2C), rust/terracotta (hex #C2532F), warm golden yellow (hex #D9A23A), sage teal (hex #4A7C7E). Typography: clean sans-serif throughout, confident hierarchy, all text crisp.
+
+LAYOUT:
+
+1. TOP BAND (~8%) — Small rust label "PATTERN 1 OF 10" in widely letter-spaced small-caps. Large bold dark-navy serif "Antimicrobial, then maintenance" on two lines.
+
+2. TIMELINE GRAPHIC (~55%) — A horizontal timeline bar runs across the full width of the poster, segmented into three coloured zones representing the three phases: rust (kill, weeks 0-2), golden (diet, weeks 2-10), sage teal (maintenance, weeks 10+). Week markers along the bar (0, 2, 10, 14, 26). Above each zone sits a Kurzgesagt-style small icon-diagram relevant to that phase: a pill capsule above the rust zone, a plate of food above the golden zone, a moon-and-clock above the sage zone. Below each zone sits the protocol detail text in clean typography:
+
+   Below rust zone: "STEP 1 · KILL" small-caps in rust, "Rifaximin" in bold dark-navy, "550 mg three times daily, 14 days. Prescription. Pimentel 2011, NEJM."
+
+   Below golden zone: "STEP 2 · DIET" small-caps in golden, "Low-FODMAP" in bold dark-navy, "6 to 8 weeks elimination, then 8 to 12 weeks structured reintroduction. Monash University."
+
+   Below sage zone: "STEP 3 · MAINTENANCE" small-caps in teal, "Prokinetic" in bold dark-navy, "Prucalopride 1 mg, erythromycin 50 mg, or LDN 2.5 to 4.5 mg nightly. Ongoing. Pimentel 2016."
+
+3. RESEARCH BOX (~15%) — Pale blue-grey background with rust left-stripe. Heading "WHAT THE RESEARCH SAYS" in small-caps bold dark navy. Three bullets:
+   - "40 to 60 percent breath-test normalisation (Pimentel 2011 TARGET trials)."
+   - "35 to 45 percent relapse within twelve months without a maintenance protocol."
+   - "The maintenance layer is the difference between patients who relapse and patients who don't."
+
+4. CAUTIONS BOX (~10%) — Pale pink background, red left-stripe. "CAUTIONS AND INTERACTIONS" heading. Body: "Rifaximin is prescription-only. Herbal alternatives interact with diabetic medication and anticoagulants. Prokinetics are off-label for SIBO. Not for IBD, coeliac, post-bariatric, or pregnancy without clinician oversight."
+
+5. FOOTER (~5%) — Thin rule above. Constellation mark icon, centre "PATTERN ATLAS — EDUCATIONAL. NOT MEDICAL ADVICE. CONSULT YOUR DOCTOR.", right "patternatlas.press/sibo".
+
+CRITICAL: every word, number, dose, brand name rendered CORRECTLY. No misspellings. All numbers exact.
+
+Format: A4 portrait, edge-to-edge, ready to print. Journey-as-timeline visual metaphor.

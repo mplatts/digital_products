@@ -1,0 +1,11 @@
+A minimalist logo mark for "Pattern Atlas" — a publishing brand for chronic-illness recovery atlases.
+
+Concept: a minimalist branching path tree — a single short trunk at the bottom that splits into 2, then 4, then 8 small endpoints at the top. The branches are thin, clean, slightly organic (not perfectly straight). Suggests many recovery paths emerging from a single starting point. Reads as a stylised neuron, a watershed, or a family tree depending on how the viewer reads it.
+
+Style: vector flat 2D illustration, single icon mark (NO TEXT, NO LETTERS, NO WORDMARK). Thin clean lines (1-1.5pt at rendered size), confident. No leaves, no decorative flourishes — just the branching skeleton itself. The endpoints are small solid dots.
+
+Composition: centered in a square 1024x1024 canvas. The tree occupies roughly the center 55% of the canvas, taller than wide. White background. Dark ink navy color (#0E1B2C) for all line work and dots.
+
+Style anchors: Random House colophon. Tree-of-life family tree illustrations. Minimalist scientific diagrams. NOT a literal botanical tree. NOT clipart. NOT a circuit board. Disciplined symbolic branching only.
+
+CRITICAL: absolutely no text, no letters, no numbers, no wordmark anywhere in the image. Just the branching icon mark itself, alone in space.
