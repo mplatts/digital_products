@@ -3,6 +3,18 @@
 > Persistent project tracker. **Update on every work session.**
 > Last updated: 2026-05-24
 
+<!-- dashboard
+state: queued
+short: Reflux
+title: The Reflux Pattern Atlas
+accent: #B8861B
+stages: research:todo draft:todo produce:todo funnel:todo tracking:todo launch:todo
+ship: ~2 weeks after SIBO ships
+note: landing/, LOOP.md, ebook.pdf on disk are legacy pre-brand content awaiting rework, not progress
+-->
+<!-- The block above feeds tools/dashboard.mjs. Update the stage states when a stage starts/finishes. -->
+
+
 ## Status
 
 - **Phase:** queued (waiting for book #1 SIBO to ship)

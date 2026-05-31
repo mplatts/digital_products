@@ -1,0 +1,36 @@
+A printable A4 portrait infographic poster (1:1.414 aspect ratio), designed as an ASCENDING LADDER / STAIRCASE of five treatment options, ranked from lowest barrier at the bottom to highest barrier at the top. The visual metaphor is a five-rung escalation staircase climbing from left-bottom to right-top, each rung a step you only climb if the one below was not enough.
+
+Style: editorial Kurzgesagt infographic — flat 2D illustration, vibrant flat colour fields, gentle gradients, clean confident typography, generous whitespace, vector-style. Inspired by long-form data journalism graphics from Pitch Interactive or Reuters Graphics.
+
+Brand palette: cream paper background (hex #FBF8F1), deep ink navy (hex #0E1B2C), rust/terracotta (hex #C2532F), warm golden yellow (hex #D9A23A), sage teal (hex #4A7C7E). Typography: clean sans-serif throughout, confident hierarchy, all text crisp.
+
+LAYOUT:
+
+1. TOP BAND (~8%) — Small rust label "PROTOCOL" in widely letter-spaced small-caps (no number). Large bold dark-navy serif "The motility layer" on one line, smaller italic "(the layer that keeps the kill phase killed)" on a second line.
+
+2. THE LADDER (~52%) — Five rungs of an ascending staircase, lowest-barrier at the bottom. A small left-side vertical arrow labelled "START LOW, CLIMB ONLY IF NEEDED". Each rung is a horizontal card with a small Kurzgesagt icon, a tag, a bold name, and a compact dose/cost line. From bottom to top:
+
+   Rung 1 (sage teal, icon: a plate with a clock = meal spacing): tag "STEP 1 · FREE · BEHAVIOURAL"; name "Lifestyle"; "Meal spacing 4 to 5 hours, vagal practice most days, sleep 7 to 9 hours. Free."
+
+   Rung 2 (golden, icon: two capsules / a ginger root): tag "STEP 2 · OVER THE COUNTER"; name "Ginger + artichoke"; "1 capsule before meals, 2 to 3 times daily. About 20 to 40 dollars a month."
+
+   Rung 3 (golden, icon: a small tablet): tag "STEP 3 · PRESCRIPTION, GENERIC"; name "Low-dose erythromycin"; "50 mg at bedtime (a prokinetic dose, not an antibiotic dose). 10 to 25 dollars a month."
+
+   Rung 4 (rust, icon: a single pill with a sunrise): tag "STEP 4 · PRESCRIPTION"; name "Prucalopride"; "1 to 2 mg once daily, morning. Cleaner cardiac profile, higher cost."
+
+   Rung 5 (rust, icon: a compounding mortar and pestle): tag "STEP 5 · COMPOUNDED"; name "Low-dose naltrexone"; "Titrate 1.5 mg up to 4.5 mg nightly. Compounded. 40 to 80 dollars a month."
+
+   A short caption under the ladder in italic dark-navy: "Most people do well on the first two rungs. Climb only if the rung below is not enough."
+
+3. RESEARCH BOX (~16%) — Pale blue-grey background with rust left-stripe. Heading "WHAT THE RESEARCH SAYS" in small-caps bold dark navy. Three bullets:
+   - "Adding a prokinetic after treatment delayed relapse in a controlled study (Pimentel 2009)."
+   - "SIBO recurs in about 28 percent of patients by 6 months and 44 percent by 9 months after antibiotics (Lauritano 2008) — the reason a maintenance layer matters."
+   - "Ginger + artichoke has small, suggestive trial support only (Giacosa 2015, Lazzini 2016); read as preliminary."
+
+4. CAUTIONS BOX (~11%) — Pale pink background, red left-stripe. "CAUTIONS AND INTERACTIONS" heading. Body: "Low-dose erythromycin is still a macrolide — baseline ECG is reasonable for cardiac patients. Low-dose naltrexone is contraindicated with opioid painkillers; vivid dreams during titration are common but transient. Prucalopride is clean but expensive. Ginger and artichoke interact with anticoagulants and may lower blood pressure."
+
+5. FOOTER (~5%) — Thin rule above. Constellation mark icon (network of 7 connected dots) on left. Centre "PATTERN ATLAS — EDUCATIONAL. NOT MEDICAL ADVICE. CONSULT YOUR DOCTOR." in small grey small-caps. Right "patternatlas.press/sibo".
+
+CRITICAL: every word, number, dose, brand name rendered CORRECTLY. No misspellings. All numbers exact: 4, 5, 7, 9, 20, 40, 50, 10, 25, 1, 2, 1.5, 4.5, 80, 28, 44, 6, 2009, 2008, 2015, 2016. Spell drug names correctly: "erythromycin", "Prucalopride", "naltrexone". Do NOT abbreviate naltrexone as "LDN" in the small-caps tag — write "Low-dose naltrexone" in full. Citation years exactly: Pimentel 2009, Lauritano 2008, Giacosa 2015, Lazzini 2016. Do NOT add any claim that naltrexone kills methane or is anti-archaeal.
+
+Format: A4 portrait, edge-to-edge, ready to print. Escalation-ladder visual metaphor.

@@ -1,0 +1,30 @@
+A printable A4 portrait infographic poster (1:1.414 aspect ratio), designed as a horizontal timeline-led step poster. A continuous timeline graphic runs across all three protocol steps, visually connecting them as a journey from week 0 to ongoing maintenance. Each step sits on the timeline with its own supporting Kurzgesagt-style diagram.
+
+Style: editorial Kurzgesagt infographic — flat 2D illustration, vibrant flat colour fields, gentle gradients, clean confident typography, generous whitespace, vector-style.
+
+Brand palette: cream paper background (hex #FBF8F1), deep ink navy (hex #0E1B2C), rust/terracotta (hex #C2532F), warm golden yellow (hex #D9A23A), sage teal (hex #4A7C7E). Typography: clean sans-serif throughout, all text crisp.
+
+LAYOUT:
+
+1. TOP BAND (~8%) — Small rust label "PATTERN 2 OF 10" in widely letter-spaced small-caps. Large bold dark-navy serif "When it's methane" on one line, smaller italic "(IMO combination protocol)" on second line.
+
+2. TIMELINE GRAPHIC (~55%) — Horizontal timeline bar across full width, segmented into three coloured zones: rust (kill, weeks 0-2), golden (diet support, weeks 2-10), sage teal (maintenance, ongoing). Week markers along the bar (0, 2, 10, 20+). Above each zone, a Kurzgesagt-style icon: a pair of pill capsules (Rifaximin + Neomycin) above rust; a plate of low-FODMAP foods above golden; a moon with a small tablet above sage. NO TEXT or numbers on any icon. Below each zone:
+
+   Below rust zone: "STEP 1 · KILL" small-caps in rust, "Rifaximin + Neomycin" in bold dark-navy, "Rifaximin 550 mg three times daily + Neomycin 500 mg twice daily, both for 14 days. Two prescriptions. Pimentel et al., ACG 2020."
+
+   Below golden zone: "STEP 2 · DIET" small-caps in golden, "Low-FODMAP support" in bold dark-navy, "6 to 8 weeks elimination, then 8 to 12 weeks structured reintroduction. Monash University research."
+
+   Below sage zone: "STEP 3 · MAINTENANCE" small-caps in teal, "Low-dose naltrexone (LDN)" in bold dark-navy, "1.5 mg to 4.5 mg titrated nightly. Compounded. Anti-archaeal effect at low dose. Ongoing."
+
+3. RESEARCH BOX (~15%) — Pale blue-grey background, rust left-stripe. "WHAT THE RESEARCH SAYS" heading in small-caps bold dark navy. Three bullets:
+   - "Single-agent Rifaximin underperforms against methane-producing archaea (Pimentel et al.)."
+   - "Combination antimicrobial protocols normalise methane breath tests at 4 to 8 weeks (Chedid 2014 + ACG 2020 IMO guidelines)."
+   - "LDN as maintenance is consensus among SIBO-focused clinicians; observational rather than RCT evidence."
+
+4. CAUTIONS BOX (~12%) — Pale pink background, red left-stripe. "CAUTIONS AND INTERACTIONS" heading. Body: "Neomycin is an aminoglycoside with documented ototoxicity at high doses. The 14-day SIBO course is short but patients with pre-existing hearing loss or kidney impairment need explicit risk discussion. LDN is contraindicated in patients on opioid analgesics. Methane is harder to clear than hydrogen; relapse without maintenance is common. Not for IBD, prior bariatric surgery, or pregnancy without clinician oversight."
+
+5. FOOTER (~5%) — Thin rule above. Small constellation mark icon (network of 7 connected dots) on left. Centre "PATTERN ATLAS — EDUCATIONAL. NOT MEDICAL ADVICE. CONSULT YOUR DOCTOR." in small grey small-caps. Right "patternatlas.press/sibo".
+
+CRITICAL: every word, number, dose, brand name rendered CORRECTLY. No misspellings. Numbers exact: 2, 10, 550, 500, 14, 6, 8, 12, 1.5, 4.5. Drug names "Rifaximin", "Neomycin", "Low-dose naltrexone", "LDN" must be correct.
+
+Format: A4 portrait, edge-to-edge, ready to print.

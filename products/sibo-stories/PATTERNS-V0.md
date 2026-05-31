@@ -1,349 +1,288 @@
-# The SIBO Pattern Atlas — v0 pattern outline
+# The SIBO Pattern Atlas — v0 protocol menu
 
-> **Status: DRAFT for iteration.** This is the v0 outline I'm starting from. It must be validated against the [research workflow](../../shared/RESEARCH-WORKFLOW.md) — Phase 1 landscape (done, see [LANDSCAPE.md](research/LANDSCAPE.md)), Phase 2 source-note collection, Phase 3 pattern detection — before chapters get written. Expect the final list to shift by ~2 patterns after real source-note clustering.
-> Last updated: 2026-05-24
+> **Status: v2 restructure in flight (2026-05-25).** Restructured from the original v1 phenotype-organised 10-pattern outline into the v2 intervention-organised menu format defined in [`shared/FORMAT.md`](../../shared/FORMAT.md). Filename retained for git-history continuity; content is now a protocol-menu outline.
+> Last updated: 2026-05-25
 
 ## Honest framing
 
-These ten patterns are drawn from what's well-recognised in the SIBO recovery community + the peer-reviewed literature, **not from a structured analysis of source notes yet**. They're a starting point for the research workflow, not a finished outline.
+This is **the ranked menu** for the SIBO Atlas — what the reader sees on page 5 when they open the book. Treatments to try, in order, followed by the unlocks (things to check when treatments keep failing).
 
-What that means practically:
-- Patterns with strong literature support (1, 2, 4, 6) are unlikely to change much.
-- Patterns rooted more in practitioner consensus than peer-review (9) might get reframed.
-- Patterns that emerge strongly from real source notes (we'll learn in Phase 3) might displace one or more of these.
-- The "honest" patterns (10) might get cut, expanded, or split — depends on whether the source corpus supports them.
+Five treatment chapters + two unlock chapters + an epilogue. The number is determined by the toolkit, not a marketing target. SIBO has roughly five mechanistically-distinct treatment categories; force-fitting to ten produces the maintenance-overlap problem the v2 format exists to fix.
 
-The book's marketing promise is *"ten paths to SIBO recovery, ranked by what's actually working."* This outline is what's plausible *before* the reading. The reading will refine it — both the patterns themselves and their ranking.
+## Ordering = composite evidence weight
 
-## Ordering = evidence weight (locked in Phase 3)
+Per [`shared/FORMAT.md`](../../shared/FORMAT.md), treatments are ordered by `(corpus × 1.5) + rigour + research`, ties broken by corpus rating. Cost / Rx-required / barrier are surfaced as columns in the menu so the reader sees trade-offs but the *order* is evidence-led. The Decision page (book page 07) tells the reader when to skip ahead (e.g. "If Rx is genuinely blocked, start at #3 instead").
 
-Per the [Pattern Atlas format spec](../../shared/FORMAT.md), patterns are ordered in the book by **composite evidence weight** = `(corpus × 1.5) + rigour + research`. Ties broken by corpus rating. The reader's first question is *"which of these is most likely to help me?"* — ordering by weight answers that on the table of contents.
+| # | Protocol | (corpus, rigour, research) | Composite | Cost | Rx? |
+|---|---|---|---|---|---|
+| 1 | Antimicrobial pathway (Rifaximin · Rifax+Neo · Herbal) | (5, 4, 5) | **16.5** | $$–$$$ | Mixed |
+| 2 | The motility layer | (4, 3, 4) | **13** | $–$$$ | Mixed |
+| 3 | High-Dose Sulfur (MSM/HDS) | (5, 4, 1) | **12.5** | $ | OTC |
+| 4 | Elemental diet | (3, 4, 4) | **12.5** | $$$$ | Supervised |
+| 5 | Treating the upstream autoimmune condition | (2, 3, 3) | **9** | $$ | Specialist |
+| — | **Unlocks** (read these if treatments keep failing) | | | | |
+| U1 | It wasn't SIBO (diagnostic redo) | (4, 3, 4) | n/a | $$ | Rx |
+| U2 | Structural workup | (2, 3, 4) | n/a | $$ | Rx |
 
-The numbers below are **v0 estimates** of each dimension, based on my prior knowledge of the SIBO literature and community before reading the source-notes corpus + initial r/SIBO search. In Phase 3, the corpus + rigour ratings get locked from actual data (story counts × story-quality scores); research ratings get locked from the citations work in Phase 4. The final ordering comes from those final weights.
+**Tiebreaker note:** Protocols 3 (MSM) and 4 (Elemental) both compute to 12.5. MSM ranks higher because its corpus rating (5) beats Elemental's (3). This is the deliberate design of the corpus×1.5 formula — the book's promise is "what patients are trying and what's helping them in the wild," and MSM has more documented adherents than elemental despite elemental's stronger RCT support. The Elemental chapter is explicitly higher-evidence in its research dimension; readers see this in the evidence dossier on page 1 of each chapter.
 
-Each pattern below has a **tentative composite** in parentheses. The book's chapter order will follow these (or their post-Phase-3 revisions) descending.
-
-| v0 # | Pattern | Tentative (corpus, rigour, research) | Composite |
-|---|---|---|---|
-| 1 | Antibiotic-then-maintenance (H₂-dominant) | (5, 4, 5) | **16.5** |
-| 2 | Methane-dominant (IMO) combination | (4, 4, 4) | **14** |
-| 6 | Diagnostic correction ("wasn't actually SIBO") | (4, 3, 4) | **13** |
-| 9 | High Dose Sulfur (MSM/HDS) | (5, 4, 1) | **12.5** |
-| 4 | Elemental diet | (3, 4, 4) | **12.5** |
-| 3 | Relapse-survivor / root-cause work | (4, 3, 3) | **12** |
-| 5 | Herbal-only / biphasic | (4, 3, 3) | **12** |
-| 7 | Structural / post-surgical | (2, 3, 4) | **10** |
-| 8 | Autoimmune-driven | (2, 3, 3) | **9** |
-| 10 | Managed, not cured | (3, 2, 1) | **7.5** |
-
-**Anticipated final ordering** (subject to Phase 3 revision): 1 → 2 → 6 → **9 → 4** → 3 → 5 → 7 → 8 → 10. MSM/HDS at chapter slot 4, ahead of Elemental Diet (corpus tiebreaker).
-
-**Change log (2026-05-24, second update):**
-1. **Composite formula recalibrated** from `corpus + rigour + (research × 2)` to `(corpus × 1.5) + rigour + research`. Ties now broken by corpus rating. Reasoning: the original 2× research weighting was a defensive choice against ranking pseudoscience high, but it under-weighted the corpus signal that the book's actual premise rests on. Pseudoscience exclusion is now handled separately at the COMPLIANCE.md level, so the formula can serve its actual purpose: surfacing what patients try and what's working.
-2. **MSM/HDS rigour bumped 3 → 4.** The Reddit MSM threads include multi-month independent update series (1mo, 2mo, 3mo, 4mo, 10mo updates from the same authors documenting dose, side effects, timeline, co-factor changes). That is more rigorous documentation than most patient-forum recovery posts. Bump is defensible.
-3. **Result:** MSM moves from chapter slot 9 to slot 4 — directly behind Diagnostic correction, ahead of Elemental Diet on the corpus tiebreaker.
-
-**Change log (2026-05-24, first update):** v0 Pattern 9 (Lifestyle / maintenance) dropped from the standalone list and folded into Pattern 1's maintenance step + Pattern 10's chronic-management framing. Replaced with **High Dose Sulfur (MSM/HDS)** — confirmed via r/SIBO Reddit search as having a substantial independent adherent base (15+ high-engagement MSM-specific threads on r/SIBO alone, multiple multi-month update series from independent users). Originating practitioner: Dr. Kathleen Janel, ND. See [pattern detail below](#pattern-9--high-dose-sulfur-msmhds-new-2026-05-24).
-
-## Protocol stubs per pattern (locked in Phase 4)
-
-Each pattern chapter needs **exact protocol-detail blocks**: drug/supplement, dose, frequency, duration, form, brand, cost, source. Abstract pattern names ("antimicrobial then maintenance") are not useful to readers; the specifics are. See [`shared/FORMAT.md`](../../shared/FORMAT.md) block 3a and [`shared/template.typ`](../../shared/template.typ) `protocol-detail()`.
-
-What follows is the **v0 protocol skeleton** — what I know now from prior knowledge of the SIBO literature. Each entry needs source-note verification in Phase 4. Numbers may shift.
-
-### Pattern 1 — Antibiotic then maintenance (H₂-dominant)
-- **Kill phase:** Rifaximin (Xifaxan) 550 mg TID × 14 days. Source: Pimentel 2011 NEJM.
-- **Diet phase:** Low-FODMAP elimination 6–8 weeks, then 8–12 weeks structured reintroduction (3 days per food group). Source: Monash University Low FODMAP Diet research.
-- **Maintenance:** prokinetic — prucalopride 1 mg nightly OR low-dose erythromycin 50 mg nightly OR LDN 2.5–4.5 mg nightly. Ongoing. Source: Pimentel 2016 motility work + clinician consensus (Siebecker, Jacobi).
-
-### Pattern 2 — Methane-dominant (IMO)
-- **Kill phase:** Rifaximin 550 mg TID + Neomycin 500 mg BID, both × 14 days. Source: Pimentel IMO trials.
-- **Alternative kill:** Rifaximin 550 mg TID + Allimax (stabilised allicin) 450 mg TID × 4 weeks. Source: Chedid 2014.
-- **Maintenance:** LDN preferred (anti-archaeal effect at low dose). 2.5–4.5 mg nightly.
-
-### Pattern 3 — Elemental diet
-- **Protocol:** Vivonex Plus, Physician's Elemental Diet (Integrative Therapeutics), or homemade per recipe. Sole nutrition for 14–21 days. ~$1,000–$1,500 USD total.
-- **Required supervision:** clinician oversight for electrolytes, refeeding risk. Not a self-administered protocol.
-- **Source:** Pimentel 2004 (~80% breath test normalisation).
-
-### Pattern 4 — It wasn't SIBO (or it wasn't only SIBO)
-- **Diagnostic re-testing:** IBS-Smart panel (anti-vinculin / anti-CdtB antibodies), full thyroid panel including TPO antibodies + reverse T3, motility studies, ileocecal valve imaging where indicated.
-- **Cost:** $200–$800 USD depending on tests pursued.
-- **Source:** Pimentel anti-vinculin work + thyroid-GI literature.
-- **No single treatment protocol** — varies by what the actual diagnosis turns out to be.
-
-### Pattern 5 — The relapse-survivor path
-- **Pre-second-round workup:** motility study, anatomical imaging where indicated, vagal-tone assessment, food-log review.
-- **Second-round protocol:** typically alternates antimicrobial class (Rifaximin → herbal, or vice versa) + adds prokinetic from day 1 + targets the cause-specific finding.
-
-### Pattern 6 — Herbal, biphasic
-- **Kill phase option A:** Candibactin AR + Candibactin BR (Metagenics). 2 caps each, twice daily with meals, 4–8 weeks. ~$120–$160/month combined. Source: Chedid 2014.
-- **Kill phase option B:** Dysbiocide + FC-Cidal (Biotics Research). Similar dosing.
-- **Reinoculation phase:** low-FODMAP-tolerant probiotics + structured diet, 4–8 weeks.
-- *(High Dose Sulfur / MSM moved to its own pattern slot as Pattern 9 — see below.)*
-
-### Pattern 7 — When the structure is the cause
-- **Workup:** abdominal imaging, motility studies, gastric emptying scan, ICV imaging where indicated.
-- **Treatment varies by finding:** adhesions may need surgical review; gastroparesis is managed; post-bariatric anatomy may need long-term protocol cycling.
-
-### Pattern 8 — When autoimmunity is the driver
-- **Coordinated care:** rheumatologist (scleroderma), endocrinologist (Hashimoto's, autoimmune gastritis), GI working together.
-- **Common shared layer:** LDN 1.5–4.5 mg nightly (anti-inflammatory + prokinetic). Source: scleroderma-GI literature + post-infectious autoimmunity literature.
-
-### Pattern 9 — High Dose Sulfur (MSM/HDS)
-- **Substance:** Methylsulfonylmethane (MSM), powder form.
-- **Target dose:** 30 g daily.
-- **Titration:** start at "a pinch" to ½ tsp (1.25 g) daily. Increase by ½ tsp every 3–7 days. Once at 10 g, ramp faster (rate unspecified). 3–6 weeks to reach target.
-- **Duration at target:** 8 weeks. Total protocol ~11–14 weeks including titration.
-- **Administration:** dissolved in juice, taken at or between meals, all at once or divided through the day.
-- **Co-factors:** molybdenum + selenium (standard supplement doses).
-- **Paired dietary support:** gentle soft-food diet initially, gradual expansion to whole-food sulfur sources (cruciferous vegetables, alliums).
-- **Branded option:** GI Janel One Powder — Dr. Kathleen Janel's branded formulation, pre-blended with co-factors.
-- **Generic option:** food-grade MSM from any reputable supplement brand (NOW Foods, Bulk Supplements, Pure Encapsulations) + standalone molybdenum + standalone selenium. Full 11–14 week generic protocol cost: ~$50–80 USD.
-- **Source:** Dr. Kathleen Janel, ND — [gijanel.com](https://gijanel.com/sulfur-deficiency-and-your-microbiome-health/). No peer-reviewed RCT at this dose. Substantial r/SIBO adherent base with multi-month independent update threads. Full source-note at `research/source-notes/blog-gijanel-sulfur-deficiency.md` (gitignored).
-- **Commercial disclosure required** in the chapter: Dr. Janel sells the branded supplement her protocol is built around. Per [`shared/FORMAT.md`](../../shared/FORMAT.md) practitioner-brand protocol rule.
-
-*Note: the previous v0 Pattern 9 (Lifestyle / maintenance) has been folded into Pattern 1's maintenance step (meal spacing + vagal tone for MMC support) and Pattern 10's chronic-management section (lifestyle layer for long-term management).*
-
-### Pattern 10 — Managed, not cured
-- **Modified diet long-term:** modified low-FODMAP with personal tolerance map, periodic reintroduction attempts.
-- **Pulsed herbals:** 1–2× per year, when symptoms creep up.
-- **Lifestyle layer + ongoing clinician relationship.**
-- **No single named protocol** — by definition this pattern is "find what works for you and sustain it." Honest framing.
+**Why autoimmune treatment is a protocol not an unlock:** treating Hashimoto's, scleroderma, or post-COVID autoimmunity *is* a treatment with real prescriptions (DMARDs, thyroid hormone, immunomodulators). It belongs in the menu, just with low corpus rating because the addressable population is narrower. Readers without an autoimmune diagnosis self-select out via the "Try if..." column.
 
 ---
 
-## The ten patterns (working list)
+## Chapter spec per protocol
 
-### Pattern 1 — Antibiotic-then-maintenance (hydrogen-dominant)
+Each chapter follows the v2 Protocol Chapter spec in [`shared/FORMAT.md`](../../shared/FORMAT.md). Recap of block order:
 
-**One-line:** First-line Rifaximin protocol followed by dietary reintroduction and prokinetic maintenance. The "textbook" path most people encounter first.
+```
+1. Title page                  rank + name + one-line
+2. THE ACTIONABLE PAGE         dose / brand / generic / cost / where to get it
+3. Evidence dossier            3-dot rating, transparent ranking basis
+4. Why this works              mechanism, when it works, when it doesn't
+5. The composite               2-page narrative
+6. What "didn't work" looks like   signpost to next chapter
+7. What the research says      3-6 papers, paraphrased
+8. Cautions + interactions     interactions, contraindications
+9. Questions for your doctor   5-8 open questions
+10. Notes                      printable space
+```
 
-**Fits:** First-time positive hydrogen-dominant breath test, no prior treatment, willing to use prescription antibiotics.
-
-**Components:** Rifaximin 550mg TID for 14 days (the published Pimentel protocol) + low-FODMAP transition + slow reintroduction + prokinetic for migrating-motor-complex support.
-
-**Literature basis (strong):**
-- Pimentel et al. 2011 NEJM (Rifaximin foundational trial)
-- Pimentel et al. 2016 on motility / prokinetics
-- Multiple follow-on RCTs and observational reports on relapse rates
-
-**Key risk:** Relapse within 3–6 months without a maintenance plan. Patients leave the gastro's office with a prescription and no path after the bottle ends.
-
-**Confidence: HIGH** — this is the standard-of-care path; well-documented.
-
----
-
-### Pattern 2 — Methane-dominant (IMO) combination protocol
-
-**One-line:** Rifaximin combined with Neomycin (or allicin as alternative) for methane-dominant SIBO, where single-agent treatment is documented to underperform.
-
-**Fits:** Methane-dominant breath test (≥10ppm or per protocol thresholds), constipation-dominant presentation, often slower-onset SIBO/IMO.
-
-**Components:** Rifaximin + Neomycin combination (Pimentel-published protocol) OR Rifaximin + allicin (alternative for patients avoiding second antibiotic). 14-day course typical.
-
-**Literature basis (strong):**
-- Pimentel et al. work on IMO and methane-archaeal overgrowth
-- Chedid et al. 2014 on herbal alternatives (allicin)
-- IMO subtype-specific guidelines emerging in recent reviews
-
-**Key risk:** Methane-dominant cases are harder to clear and more prone to relapse. Neomycin has its own resistance and ototoxicity concerns at high doses.
-
-**Confidence: HIGH** — distinct enough from Pattern 1 to warrant its own chapter; recognised in clinical guidelines.
+The actionable page (block 2) is the page-1 spread for each chapter. A reader who only skims gets the dose, brand, and cost they need.
 
 ---
 
-### Pattern 3 — The relapse-survivor path (root-cause work)
+## Protocol details (v0 — locked in Phase 4 from citations)
 
-**One-line:** First round of treatment worked, then it didn't. Second round focuses on *why* the SIBO came back — motility, structure, stress, vagal tone — before repeating the kill phase.
+### Protocol 1 — Antimicrobial pathway
 
-**Fits:** Post-treatment relapsers, especially those for whom multiple rounds of antimicrobials have failed.
+The merged chapter. Three protocol-detail blocks stacked on the actionable page:
 
-**Components:** Underlying-cause investigation (gastroparesis testing, ileocecal valve dysfunction, adhesions, stress / vagal assessment), then a second targeted intervention paired with cause-directed work.
+**Block 1A — Rifaximin (first-line, H₂-dominant)**
+- Dose: Rifaximin 550 mg three times daily for 14 days
+- Brand: Xifaxan (Salix Pharmaceuticals)
+- Generic: rifaximin is on-patent in the US (expensive); international generics exist
+- Cost: ~$2,000 retail US (often <$200 with commercial insurance); ~$50–150 internationally
+- Source: Pimentel et al. 2011 NEJM (TARGET 1/2 trials)
 
-**Literature basis (mixed):**
-- Pimentel and others on motility as the underlying driver
-- Siebecker's "Underlying Causes" framework (practitioner consensus, less peer-reviewed)
-- Emerging research on vagal tone, anti-vinculin antibodies
+**Block 1B — Rifaximin + Neomycin (methane-dominant / IMO)**
+- Dose: Rifaximin 550 mg TID + Neomycin 500 mg BID, both × 14 days
+- Why combo: single-agent Rifaximin underperforms against methane-producing archaea; Neomycin adds anti-archaeal coverage
+- Cost: + ~$50 for Neomycin
+- Source: Pimentel IMO combination trials
 
-**Key risk:** Patients spiralling into expensive testing without a clear hypothesis. Some "underlying causes" cited in alt-health spaces aren't evidence-based.
+**Block 1C — Herbal antimicrobials (antibiotic-averse, post-C-diff)**
+- Dose: Candibactin AR + Candibactin BR (Metagenics), 2 capsules of each twice daily with meals, 4–8 weeks
+- Alternative: Dysbiocide + FC-Cidal (Biotics Research)
+- Cost: ~$120–160/month
+- Generic active compounds: berberine, oregano oil, thyme oil, allicin
+- Source: Chedid et al. 2014 (Global Advances in Health and Medicine) — head-to-head comparable normalisation to Rifaximin
+- **Commercial disclosure:** Metagenics and Biotics Research supplements are sold via clinician referral with revenue share; the active compounds are available generically at lower cost.
 
-**Confidence: MEDIUM-HIGH** — the pattern is real; the cause taxonomy needs careful framing.
+**Composite narratives:** Anna (Rifaximin, female 30s, H₂-dominant) + Marcus (Rifax+Neo, male late-30s, methane after IBS-C misdiagnosis) + Hannah (Herbal, female 30s, prior C-diff drove antibiotic aversion). Three short narratives, one chapter.
 
----
-
-### Pattern 4 — The elemental diet path
-
-**One-line:** 2–3 weeks of medically-supervised elemental formula. High effectiveness in studies, hard to actually do.
-
-**Fits:** Severe SIBO, antibiotic-resistant or antibiotic-averse, relapse history, willing to undertake a difficult protocol with clinician oversight.
-
-**Components:** Physician's Elemental Diet, Vivonex Plus, or homemade equivalent for 14–21 days. Strict — no other food. Medical supervision *required*.
-
-**Literature basis (strong but narrow):**
-- Pimentel et al. 2004 reported breath-test normalisation in ~80% of subjects
-- Limited follow-up data on relapse rates after elemental alone
-- Generally considered second-line or last-resort
-
-**Key risk:** **REFEEDING SYNDROME, ELECTROLYTE IMBALANCE.** Not safe to undertake without medical supervision. Palatability is genuinely awful — high dropout rate. Cost is substantial ($500–$1500 for the prescription formulas).
-
-**Confidence: HIGH on the protocol, MEDIUM on the realistic outcomes** — the studies are small and the real-world adherence is poor.
+**Common cautions:** Rifaximin generally well-tolerated. Neomycin has ototoxicity concerns at high cumulative dose. Herbal interactions: berberine + diabetic meds, oregano + anticoagulants, allicin + blood thinners. Pregnancy contraindication for Candibactin AR (thyme/oregano content).
 
 ---
 
-### Pattern 5 — The herbal-only / biphasic path
+### Protocol 2 — The motility layer
 
-**One-line:** Herbal antimicrobial protocols instead of antibiotics. Two-phase structure (kill phase → reinoculation/repair phase) common in practitioner protocols.
+The new chapter that consolidates LDN, prokinetics, ginger+artichoke, and lifestyle work. **Most often the missing layer when first-round antimicrobials don't last.** Multiple protocol-detail blocks stacked from lowest-barrier to highest:
 
-**Fits:** Patients who can't or won't use prescription antibiotics, post-antibiotic relapsers wanting to switch approach, patients with practitioner-led care (functional medicine, naturopathic).
+**Block 2A — Lifestyle (free, start here)**
+- Meal spacing: 4–5 hours between meals, no grazing, allows MMC (migrating motor complex) sweeps
+- Sleep prioritisation (MMC is largely nocturnal)
+- Vagal tone practices: cold exposure, humming, gargling, deep breathing
+- Source: Pimentel 2016 motility work + clinical consensus
 
-**Components:** Candibactin AR + BR (Metagenics), Dysbiocide + FC-Cidal (Biotics), or comparable. 4–8 week kill phase. Optional reinoculation phase with low-FODMAP-tolerant probiotics + diet work.
+**Block 2B — Ginger + artichoke (OTC, no prescription)**
+- Substance: ginger root extract + artichoke leaf extract (often combined)
+- Brand option: Motility Activator (Integrative Therapeutics) — practitioner-channel
+- Generic option: any reputable ginger root extract + artichoke leaf extract supplement
+- Dose: typically 1 capsule before meals 2–3× daily
+- Cost: ~$20–40/month
+- Source: Lazzini et al. studies on gastric emptying — *citation specifics TBC in Phase 4 literature pass*
+- **Commercial disclosure:** practitioner-channel product where applicable; generic equivalents work the same.
 
-**Literature basis (moderate, growing):**
-- Chedid et al. 2014 head-to-head with Rifaximin — comparable efficacy in their study
-- Practitioner consensus around biphasic structure
-- Less RCT data than the antibiotic path
+**Block 2C — Low-dose erythromycin (Rx)**
+- Dose: ~50 mg at bedtime
+- Mechanism: motilin agonist; subtherapeutic dose for prokinetic effect, below antimicrobial threshold
+- Cost: generic, <$20/month
+- Cautions: macrolide antibiotic; QT prolongation concerns in cardiac patients
 
-**Key risk:** Several herbs have significant medication interactions (berberine + diabetic meds, oregano oil + anticoagulants, allicin + blood thinners). Some practitioner protocols layer 5–10 supplements with thin evidence.
+**Block 2D — Prucalopride (Rx, newer)**
+- Dose: 1–2 mg daily
+- Mechanism: 5-HT4 agonist
+- Cost: ~$200–400/month (no generic in many markets)
+- Newer agent; cleaner side-effect profile than erythromycin for long-term use
 
-**Confidence: MEDIUM-HIGH** — the path is well-trodden; the strict evidence base is thinner than antibiotics.
+**Block 2E — Low-dose naltrexone (LDN, Rx compounded)**
+- Dose: 1.5 mg titrated to 4.5 mg nightly over 2–4 weeks
+- Compounded — requires a pharmacy with documented LDN experience
+- Mechanism: anti-inflammatory at low dose + prokinetic effect + autoimmune modulation
+- Cost: ~$40–80/month at most compounding pharmacies
+- Contraindicated on opioid analgesics. Vivid dreams during titration common but transient.
 
----
+**Composite narrative:** Priya (the relapse-survivor; gastric emptying scan revealed mild gastroparesis; added motility layer from day 1 of round two). Story arc: why round one didn't last → the motility unlock → trying ginger first, then escalating to LDN when ginger wasn't enough.
 
-### Pattern 6 — The diagnostic correction path ("it was actually X")
-
-**One-line:** "SIBO" treatment failed because the diagnosis was incomplete — patient actually has post-infectious IBS, methane-IMO mis-classified as hydrogen, or another condition entirely.
-
-**Fits:** Patients whose treatment didn't work despite following protocols; patients with conflicting test results; patients whose "SIBO" history is years old without confirmation.
-
-**Components:** Re-testing (breath test interpretation, anti-vinculin / anti-CdtB antibody testing for post-infectious IBS, motility testing, IBS-Smart panel), then re-routing to the actual indicated path.
-
-**Literature basis (strong):**
-- Pimentel et al. on anti-vinculin / IBS-Smart
-- Multiple papers on breath test interpretation thresholds and pitfalls
-- Recent reviews on the SIBO–IBS overlap
-
-**Key risk:** Diagnostic over-testing — patients (and some practitioners) collect tests faster than they integrate them. Some private tests have unclear validation.
-
-**Confidence: HIGH** — this is increasingly recognised as a real pattern; the "every refractory SIBO case might not be SIBO" message has been gaining traction in clinical talks.
-
----
-
-### Pattern 7 — The structural / post-surgical path
-
-**One-line:** SIBO secondary to anatomical factors — adhesions, gastroparesis, blind-loop syndrome, post-bariatric anatomy, ileocecal valve dysfunction. Treatment without addressing structure tends to recur.
-
-**Fits:** Post-abdominal-surgery SIBO, post-bariatric, post-gallbladder, IBD-related, diabetic gastroparesis.
-
-**Components:** Imaging (when appropriate), motility studies, sometimes surgical or interventional review. Antimicrobial treatment paired with motility support; in some cases structural correction is the only durable answer.
-
-**Literature basis (moderate-strong):**
-- Multiple papers on post-bariatric SIBO incidence
-- Established research on gastroparesis–SIBO overlap
-- Less consolidated review on adhesions, but clinical recognition is solid
-
-**Key risk:** Patients in this pattern have often been mis-treated for years as if their SIBO were idiopathic. The honest framing: not all SIBO is reversible with antibiotics alone.
-
-**Confidence: HIGH on the pattern existing, MEDIUM on what to say about non-surgical management** — needs careful framing about what's realistic.
+**This chapter's job:** make the reader understand that maintenance isn't optional. Single-protocol kill phases without a motility layer relapse 60–80% within 6 months. This is the layer most patients skip and it's the most-cited reason for failure.
 
 ---
 
-### Pattern 8 — The autoimmune-driven path
+### Protocol 3 — High-Dose Sulfur (MSM/HDS)
 
-**One-line:** SIBO secondary to autoimmunity — scleroderma's GI dysmotility, Hashimoto's, autoimmune gastritis, post-COVID autoimmune flare. Treating SIBO without addressing the underlying immune dysfunction = perpetual relapse.
+Standalone chapter (corpus tiebreaker over Elemental).
 
-**Fits:** Patients with known autoimmune diagnoses + recurring SIBO; long-COVID GI presentations; women with multiple "mystery" diagnoses (this demographic is over-represented in autoimmune-driven SIBO).
+**Actionable page:**
+- Substance: methylsulfonylmethane (MSM), powder form
+- Target dose: 30 g daily
+- Titration: start at "a pinch" to ½ tsp (1.25 g) daily; increase by ½ tsp every 3–7 days; once at 10 g, ramp faster; 3–6 weeks to reach target
+- Duration at target: 8 weeks; total protocol ~11–14 weeks
+- Co-factors: molybdenum + selenium (standard supplement doses)
+- Paired dietary support: gentle soft-food diet initially; gradual expansion to whole-food sulfur sources
+- Branded option: GI Janel One Powder (~$60/month)
+- Generic option: food-grade MSM (NOW Foods, Bulk Supplements) + standalone molybdenum + selenium — full protocol ~$50–80 USD
+- Source: Dr. Kathleen Janel, ND — [gijanel.com](https://gijanel.com/sulfur-deficiency-and-your-microbiome-health/)
+- **Commercial disclosure:** Dr. Janel sells the branded supplement her protocol is built around; generic MSM at the same dose with separate co-factors works identically.
 
-**Components:** Coordination with the autoimmune-managing specialist (rheumatologist, endocrinologist); SIBO treatment timed around immune flares; sometimes immunomodulators alongside antimicrobials.
+**Evidence honesty:** corpus 5 (substantial r/SIBO adherent base, 15+ threads with multi-month update series), rigour 4 (independent update threads at 1mo/3mo/6mo/10mo intervals), research 1 (no RCT at this dose; MSM has osteoarthritis trials at 1.5–6 g/day but nothing at 30 g for SIBO). The chapter is honest about the evidence gap.
 
-**Literature basis (moderate):**
-- Scleroderma-SIBO well-documented in rheumatology literature
-- Post-infectious autoimmunity (Pimentel's anti-CdtB work) → bridge to Pattern 6
-- Growing post-COVID GI literature
-
-**Key risk:** Crossing specialties is logistically hard for patients. This pattern often requires *both* a GI and another specialist working together, which doesn't happen by default.
-
-**Confidence: MEDIUM-HIGH** — real pattern, evidence base is scattered across specialties.
-
----
-
-### Pattern 9 — High Dose Sulfur (MSM/HDS) [new 2026-05-24]
-
-**One-line:** A naturopathic protocol using oral MSM (methylsulfonylmethane) powder at ~30 g daily for 8 weeks after titration. Credited by a substantial independent adherent base on r/SIBO, particularly for hydrogen-sulfide-dominant SIBO and treatment-refractory cases.
-
-**Fits:** Patients who have tried antimicrobial paths without lasting success; hydrogen-sulfide-dominant breath-test patterns (the H₂S subtype); people seeking a non-antibiotic protocol with a documented adherent community.
-
-**Components:** see protocol stub below. MSM powder titrated up to 30 g/day, held for 8 weeks. Molybdenum + selenium co-factors. Soft-food diet initially.
-
-**Literature basis (weak — that's the honest framing):**
-- **Originator:** Dr. Kathleen Janel, ND, who has published her HDS protocol at gijanel.com and claims 25+ years of clinical use.
-- **MSM has some peer-reviewed research** for osteoarthritis, joint health, and exercise recovery — generally at doses of 1.5–6 g/day.
-- **No RCTs at 30 g/day** for SIBO or any other gut condition. The dose is ~10–30× the supplement-label range.
-- **Mechanism claims** (sulfur as antimicrobial / antifungal, gut barrier support, sulfur deficiency contributing to H₂S overgrowth) are not validated in controlled studies.
-- **The case for inclusion** rests on: Dr. Janel's clinical experience, a substantial Reddit adherent base with multi-month independent update threads (the seminal r/SIBO post from 2020 has spawned ongoing community discussion), and the fact that several adherents specifically credit it for hydrogen-sulfide presentations where standard antimicrobial paths are weaker.
-
-**Key risk:** High-dose sulfur intake is well outside standard supplement dosing. Side-effect profile (per Dr. Janel and the Reddit threads): headaches, flushing, nausea, fatigue (transient "sulfur intolerance"), Herxheimer reaction. Possible interactions with anticoagulants. Pregnancy contraindication for high-dose supplements. **No safety data from controlled trials at this dose.**
-
-**Confidence: MEDIUM on the pattern existing in the corpus (the Reddit adherent base is real); LOW on clinical validation (no peer-reviewed support at this dose).** The chapter must be honest about both. Reader gets the protocol details + the evidence-gap framing + the commercial-disclosure (Dr. Janel sells GI Janel One Powder, her own MSM formulation) + the generic-equivalent option.
+**Composite narrative:** Jen (female late-20s, H₂S-dominant, found GI Janel at 2am after three failed Rifaximin rounds). The titration ramp + the "sulfur intolerance" wall + breaking through.
 
 ---
 
-### Pattern 10 — The "managed, not cured" path
+### Protocol 4 — Elemental diet
 
-**One-line:** Some people don't reach durable remission. Sustainable management — modified diet long-term + periodic herbal pulses + lifestyle layer — becomes the goal rather than eradication.
+Standalone chapter.
 
-**Fits:** Multi-protocol relapsers; structural underlying causes that can't be corrected; patients with multiple comorbid conditions; patients prioritising function over "cure."
+**Actionable page:**
+- Protocol: Vivonex Plus, Physician's Elemental Diet (Integrative Therapeutics), or homemade per published recipe
+- Sole nutrition for 14–21 days
+- Cost: ~$1,000–1,500 USD total for prescription formulas; ~$300–500 homemade
+- **Medical supervision required** for electrolyte monitoring + refeeding-syndrome prevention
+- Source: Pimentel et al. 2004 — 80% breath-test normalisation in the original trial
+- Followed by structured reintroduction over 4–8 weeks (Siebecker biphasic refeeding chart is one published approach)
 
-**Components:** Modified low-FODMAP long-term (with periodic reintroduction attempts), pulsed herbal antimicrobials, careful supplement strategy, ongoing relationship with an informed clinician.
+**Evidence honesty:** corpus 3 (fewer patients actually complete elemental; the day-7 wall is real), rigour 4 (when stories exist they're well-documented because the protocol is intense), research 4 (Pimentel 2004 is small but methodologically clean; some follow-on observational data).
 
-**Literature basis (limited; framing-driven):**
-- No clean peer-reviewed support for "managed not cured" as a protocol — it's an honest framing the brand chooses to include
-- Pimentel and others have acknowledged in recent talks that not everyone achieves durable remission
-- Patient-community wisdom strongly recognises this reality
+**Composite narrative:** David (male 40s, refractory after three antimicrobial rounds; medically supervised; the day-7 wall as central beat).
 
-**Key risk:** This chapter could read as defeatist if poorly framed. Alternative risk: framing too positively misleads readers who'd benefit from continued aggressive treatment.
-
-**Confidence: LOW on protocol, HIGH on honesty.** This pattern earns its place because the book's brand promise is *honest synthesis,* and pretending everyone recovers fully would be dishonest. The question is whether 1 in 10 source notes supports including this as a distinct chapter, or whether it should be folded into Pattern 3 (relapse-survivors).
-
----
-
-## Explicitly NOT in this list (and why)
-
-- **Specific supplement brand protocols** (e.g. a chapter on Candibactin AR/BR specifically) — these belong *within* patterns 1, 2, or 5, not as patterns themselves. Naming brand-protocol chapters reads as endorsement.
-- **Carnivore diet, extended fasting, keto-for-SIBO** — fringe protocols without research support. Excluded unless the literature shifts.
-- **Coffee enemas, chlorine dioxide / MMS, urine therapy** — pseudoscience cluster, explicitly excluded per [COMPLIANCE.md](./COMPLIANCE.md).
-- **"Just take probiotics"** — contested in SIBO literature (some strains worsen symptoms in some patients). Discussed within patterns 5 and 9 with appropriate caution; not its own pattern.
-- **MAST cell / histamine intolerance overlap** — real overlap, but a different condition; risks distracting the book from its core scope.
+**Cautions:** refeeding syndrome (sudden drop in phosphorus, magnesium, potassium) is the headline risk. Electrolyte checks at days 7 and 14. Palatability-driven dropout is the most common failure mode. Contraindicated in pregnancy, severe kidney impairment, eating-disorder history, type-1 diabetes without endocrinology supervision, current chemotherapy.
 
 ---
 
-## What needs to happen next to lock this list
+### Protocol 5 — Treating the upstream autoimmune condition
 
-Following the [research workflow](../../shared/RESEARCH-WORKFLOW.md):
+Standalone chapter for patients with diagnosed (or suspected) autoimmune drivers.
 
-- [ ] **Phase 1 landscape survey** — use Perplexity to validate the pattern names against community consensus + identify any pattern I'm missing
-- [ ] **Phase 2 source collection** — 100+ source-notes into `research/source-notes/` (gitignored)
-- [ ] **Phase 3 pattern clustering** — LLM-assisted clustering of source-notes, verify that each pattern has ≥10 source-note backers
-- [ ] **Phase 4 literature** — 3–6 peer-reviewed citations per pattern collected into `citations.md`
-- [ ] **Phase 5 drafting** — chapter by chapter
+**Actionable page (treatment depends on the upstream diagnosis):**
+- Hashimoto's → thyroid hormone replacement (levothyroxine ± T3) + slow ramp on prokinetic
+- Scleroderma → DMARDs per rheumatology + permanent prokinetic + cycled antimicrobial
+- Autoimmune gastritis → B12 + iron repletion + immunomodulator per gastroenterology
+- Post-COVID autoimmune motility → emerging; often managed with LDN + lifestyle + symptom-directed
+- LDN as a shared bridge across these (1.5 → 4.5 mg titrated, compounded)
+- Source: scleroderma-GI literature (Marie et al., Vergne-Salle et al.) + post-infectious autoimmunity (Pimentel anti-CdtB)
 
-Two patterns likely to change after Phase 3: Pattern 9 (might get reframed or merged into a "post-treatment" section), Pattern 10 (might get cut or merged into Pattern 3 if source corpus doesn't support a standalone chapter).
+**Evidence honesty:** corpus 2 (smaller addressable population), rigour 3, research 3 (strong in rheumatology literature; SIBO-specific arm moderate).
 
-If the source corpus surfaces a strong pattern I'm missing — and the candidates are **(a) MCAS / histamine-intolerance overlap**, **(b) post-COVID GI / long-COVID SIBO**, **(c) hormonal-cycle-linked SIBO presentations** — that's a candidate for replacing the weakest pattern in this v0 list.
+**Composite narrative:** Rachel (female 30s, Hashimoto's + post-COVID flare; LDN bridge; specialist coordination as the unlock).
 
-## Working titles for the chapters
+**Cautions:** active autoimmune flares require the specialist team's lead, not the GI team's. Specialist coordination is non-optional. LDN contraindicated on opioid analgesics.
 
-Pattern chapter titles set the cover-to-cover scanning experience. Working titles below — short, descriptive, not preachy:
+---
 
-1. *Antibiotic, then maintenance*
-2. *When it's methane (IMO)*
-3. *The relapse survivor*
-4. *The elemental diet*
-5. *Herbal, biphasic*
-6. *It wasn't SIBO (or it wasn't only SIBO)*
-7. *When the structure is the cause*
-8. *When autoimmunity is the driver*
-9. *High Dose Sulfur*
-10. *Managed, not cured*
+### Unlock U1 — It wasn't SIBO (diagnostic correction)
+
+Short chapter (4–5 pages). Not a treatment — a "before you try another protocol, check this" unlock.
+
+**Actionable page:**
+- IBS-Smart panel — anti-vinculin + anti-CdtB antibodies; identifies post-infectious autoimmune driver
+- Full thyroid panel — TSH + free T3 + free T4 + reverse T3 + TPO + thyroglobulin antibodies (TSH-only screens miss Hashimoto's and conversion issues)
+- Gastric emptying scintigraphy OR SmartPill — identifies gastroparesis or colonic inertia
+- IBD workup if symptoms suggest (calprotectin, colonoscopy)
+
+**Composite narrative:** Sarah (female 30s, three failed Rifaximin rounds, turned out to have post-infectious IBS via IBS-Smart anti-vinculin+).
+
+**Why this is an unlock:** the patient who reads this chapter discovers their treatment isn't working because the diagnosis is incomplete or wrong. Result is re-routing to a different chapter (or a different book entirely).
+
+---
+
+### Unlock U2 — Structural workup
+
+Short chapter (4–5 pages). Not a treatment — a "if treatments keep failing, image" unlock.
+
+**Actionable page:**
+- Abdominal CT or MRI for adhesions
+- Gastric emptying scintigraphy for gastroparesis
+- Small-bowel follow-through for blind-loop anatomy
+- Surgical history matters: c-section, appendectomy, gallbladder removal, hernia repair, bariatric surgery
+- Treatment is finding-specific: adhesions → visceral physical therapy (Barral Institute trained practitioner); gastroparesis → permanent prokinetic; post-bariatric → cycling antimicrobial + bariatric team co-management
+
+**Composite narrative:** Tara (female 40s, prior c-section + appendectomy → adhesions on CT).
+
+---
+
+## Epilogue — Managed, not cured
+
+4–6 page closing essay (not its own chapter in the menu).
+
+For readers who exhaust the menu and don't reach durable remission. Reframe: sustainable management as the goal. Personalised diet + 1–2 pulsed antimicrobial rounds per year + continuous motility layer + ongoing clinician relationship. The "managed not cured" framing is the destination chapter; James's composite narrative anchors it.
+
+**Why demoted from a standalone protocol:** in the v2 frame, "managed not cured" isn't a thing the reader *tries* — it's the *outcome state* for some readers. Belongs at the book's close as framing, not in the menu as a competing intervention.
+
+---
+
+## Explicitly NOT in this menu (and why)
+
+Carried forward from v1 list, unchanged:
+
+- **Specific supplement brand protocols** as their own chapters (e.g. a chapter on Atrantil) — these belong *within* the antimicrobial chapter, not as standalone menu items.
+- **Carnivore diet, extended fasting, keto-for-SIBO** — fringe protocols without research support.
+- **Coffee enemas, chlorine dioxide / MMS, urine therapy** — pseudoscience cluster, excluded per [COMPLIANCE.md](./COMPLIANCE.md).
+- **"Just take probiotics"** — contested in SIBO literature; appears within the herbal/biphasic sub-block as part of reinoculation, not its own chapter.
+- **MCAS / histamine intolerance** — real overlap, different condition; distracts from core scope.
+
+---
+
+## Change log
+
+**2026-05-25 — v2 restructure.** Converted 10-pattern phenotype-organised outline to 5-treatment + 2-unlock intervention-organised menu. Trigger: chapter review surfaced maintenance-tool overlap (LDN, prokinetics, low-FODMAP) across multiple phenotype chapters — the v2 format eliminates this by giving each tool one home chapter. See [`shared/FORMAT.md`](../../shared/FORMAT.md) v1 → v2 versioning note for the full reasoning.
+
+Specifically:
+- **Old Patterns 1 + 2 + 5 (antibiotic / methane / herbal) merged** into new Protocol 1 (Antimicrobial pathway) as three sub-options within one chapter.
+- **Old Pattern 3 (relapse-survivor)** absorbed into new Protocol 2 (Motility layer); the "what to do on round two" content becomes the chapter's narrative spine, with the motility-layer protocol blocks (ginger+artichoke, lifestyle, erythromycin, prucalopride, LDN) as the actionable content.
+- **Old Pattern 9 (MSM)** retained as Protocol 3 (corpus tiebreaker).
+- **Old Pattern 4 (Elemental)** retained as Protocol 4.
+- **Old Pattern 8 (Autoimmune)** retained as Protocol 5.
+- **Old Pattern 6 (Diagnostic correction)** demoted to Unlock U1 — it's not a treatment, it's a "check this before trying more treatments."
+- **Old Pattern 7 (Structural)** demoted to Unlock U2 — same reasoning.
+- **Old Pattern 10 (Managed not cured)** demoted to Epilogue — not an intervention but an outcome-state framing.
+- **Ginger + artichoke added** as the OTC option in the motility layer (Matt's catch — OTC prokinetic options are real and under-represented in the v1 outline).
+
+**2026-05-24 (second update):** composite formula recalibrated from `corpus + rigour + (research × 2)` to `(corpus × 1.5) + rigour + research`. MSM rigour bumped 3 → 4 based on r/SIBO multi-month update threads. Pseudoscience exclusion moved to COMPLIANCE.md level.
+
+**2026-05-24 (first update):** v0 Pattern 9 (Lifestyle / maintenance) folded into Pattern 1 maintenance step + Pattern 10. Replaced with High Dose Sulfur (MSM/HDS) confirmed via r/SIBO Reddit search.
+
+---
+
+## What needs to happen next
+
+- [ ] Phase 4 literature pass — lock citations for each new protocol chapter
+- [ ] Rewrite preview.typ to the new chapter order (currently has 10 v1 chapters in old order; needs merge of P1+P2+P7 into new Ch1; build new Ch2 motility-layer from P6 + scattered content; demote P10 to epilogue)
+- [ ] Build the Menu page + Decision page (new front-of-book content per FORMAT.md v2)
+- [ ] Re-design the "What didn't work looks like" block per chapter (new in v2; doesn't exist in current chapters)
+- [ ] Regenerate posters: scrap pattern-02 + pattern-06 + pattern-10 PNGs; create a new Antimicrobial pathway poster (or 3 sub-posters within); create a new Motility layer poster
+- [ ] Update working titles list below
+
+## Working titles for the new chapters
+
+1. *Antimicrobial pathway* — Rifaximin, methane combination, herbal alternative
+2. *The motility layer* — what was missing from round one
+3. *High-Dose Sulfur* — when sulfur is the lever
+4. *The elemental diet* — when antimicrobials aren't enough
+5. *Treating the upstream* — when SIBO is downstream of autoimmunity
+6. *Unlock — It wasn't SIBO* — when the diagnosis is the problem
+7. *Unlock — Structural workup* — when imaging matters
+
+Epilogue: *Managed, not cured*
 
 Rename freely; these are placeholders.

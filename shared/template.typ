@@ -48,6 +48,28 @@
 )
 
 // ============================================================
+// v2 chapter mode: switches the level-1 heading label between
+// "Protocol · N" (default), "Unlock · UN", and "Epilogue".
+//   - chapter-mode: current section type
+//   - unlock-counter: increments before each unlock chapter heading
+//   - begin-unlock(): place before each unlock chapter title; sets mode + steps counter
+//   - begin-epilogue(): place before the epilogue chapter title
+// ============================================================
+
+#let chapter-mode = state("chapter-mode", "protocol")
+#let protocol-counter = counter("protocol-counter")
+#let unlock-counter = counter("unlock-counter")
+
+#let begin-unlock() = {
+  chapter-mode.update("unlock")
+  unlock-counter.step()
+}
+
+#let begin-epilogue() = {
+  chapter-mode.update("epilogue")
+}
+
+// ============================================================
 // Constellation brand mark
 //   - 7 dots connected by thin lines in an organic asymmetric pattern
 //   - Renders at any size; reused for cover, half-title, footer mark
@@ -131,15 +153,34 @@
   )
   show heading: set text(font: fonts.display, fill: brand.body-ink)
   show heading: set par(first-line-indent: 0pt)
+  // Manually-stepped counter for level-1 protocol chapters. We do not use
+  // `set heading(numbering: ...)` because we want custom labels (Protocol · N,
+  // Unlock · UN, Epilogue) selected via chapter-mode state — not Typst's
+  // default numeric heading numbering.
   show heading.where(level: 1): it => {
     pagebreak(weak: true)
+    // Step the protocol counter only when in protocol mode.
+    context {
+      if chapter-mode.get() == "protocol" {
+        protocol-counter.step()
+      }
+    }
     v(1.0cm)
     block(
       stroke: (left: 3pt + accent),
       inset: (left: 12pt, top: 0pt, bottom: 0pt),
       context {
-        let n = counter(heading.where(level: 1)).get().first() + 1
-        text(size: 9pt, weight: "medium", tracking: 0.18em, fill: accent)[#upper("Pattern · " + str(n))]
+        let mode = chapter-mode.get()
+        let label = if mode == "unlock" {
+          let u = unlock-counter.get().first()
+          "Unlock · U" + str(u)
+        } else if mode == "epilogue" {
+          "Epilogue"
+        } else {
+          let n = protocol-counter.get().first()
+          "Protocol · " + str(n)
+        }
+        text(size: 9pt, weight: "medium", tracking: 0.18em, fill: accent)[#upper(label)]
         v(0.2cm)
         set text(hyphenate: false)
         text(size: 22pt, weight: "bold")[#it.body]
@@ -287,23 +328,27 @@
 // "How to read this book" — explains structure + framing
 // ============================================================
 
-#let how-to-read(condition: "", n-patterns: 10) = {
+#let how-to-read(condition: "", n-protocols: 5, n-unlocks: 2) = {
   set page(fill: brand.paper)
   set align(left + top)
   v(0.5cm)
-  text(size: 18pt, weight: "bold", font: fonts.body)[How to read this book]
+  text(size: 18pt, weight: "bold", font: fonts.body)[How to use this book]
   v(0.6cm)
   set par(leading: 0.72em)
   [
-    This is an atlas of #n-patterns recovery patterns observed in publicly shared #condition stories and described in the peer-reviewed research literature. It is not a treatment plan. It is not a substitute for a clinician. It is a map of what other people have tried, what the research says about each path, and the questions worth bringing to your next appointment.
+    This is a ranked menu of #n-protocols treatments to try for #condition, plus #n-unlocks chapters of unlocks to check when treatments keep failing. It is not a treatment plan. It is not a substitute for a clinician. It is a map of what other people have tried, what the research says about each path, and what you can bring to your next appointment.
   ]
   v(0.4cm)
   [
-    Each pattern chapter contains: a quick-look fact box, a composite story illustrating the pattern, the relevant research findings with citations, cautions and known interactions, and a list of questions to ask your doctor. Read in any order. The patterns are not ranked — what fits one person rarely fits another.
+    *The model:* open to the menu (next page). Pick #1. Read that chapter. The first page of every chapter is the actionable summary — dose, brand, generic equivalent, cost, where to get it. Try it (with your doctor). If it doesn't work, the chapter tells you what *"didn't work"* looks like and points you to the next chapter to consider.
   ]
   v(0.4cm)
   [
-    *About the stories.* Every named character is a fictional composite. The patterns are real; the people are not. Methodology is on the next page.
+    *You don't have to start at #1.* The decision page (after the menu) lists situations where you should jump ahead — for example, if you have a diagnosed autoimmune condition, or if you've already tried the first-line protocol twice. Use the decision page; then start at the chapter it sends you to and work down from there.
+  ]
+  v(0.4cm)
+  [
+    *About the stories.* Every named character is a fictional composite. The protocols are real; the people are not. Methodology is on a later page.
   ]
   pagebreak()
 }
@@ -471,10 +516,174 @@
   [
     *Composite weight = `(corpus × 1.5) + rigour + research`. Ties are broken by corpus rating.*
 
-    Corpus is the more heavily weighted dimension because this book is fundamentally about what patients try and what is working for them. Research backing still counts — it is part of the composite — but a pattern with a substantial adherent base and weak peer-review at the dose people are actually using belongs ranked higher than a strict RCT-count would suggest.
-
-    A higher-ranked pattern is more likely to be worth investigating for someone matching the *Who this fits* line in its quick-look. A lower-ranked pattern may be the right one for *you*. Read in order if you are new to the literature; jump to whichever pattern fits your case if you are not.
+    Corpus is the more heavily weighted dimension because this book is fundamentally about what patients try and what is working for them. Research backing still counts — it is part of the composite — but a protocol with a substantial adherent base and weak peer-review at the dose people are actually using belongs ranked higher than a strict RCT-count would suggest.
   ]
+  v(0.5cm)
+  text(weight: "semibold", size: 11pt, font: fonts.display)[Cost and prescription requirement are not in the ranking — they are columns]
+  v(0.1cm)
+  [
+    The menu page shows cost (`$` to `$$$$`), prescription requirement (OTC / Rx / Supervised / Specialist), and a one-line *"Try if..."* clause for every protocol. These are not weighted into the ranking, but they are visible so you can make your own trade-off. If the #1 protocol is prescription-only and your situation rules out a prescription, the decision page tells you where to start instead. We do not fake-rank by cost or barrier because that would produce an order that doesn't match the evidence — we surface the trade-off and let you choose.
+  ]
+  pagebreak()
+}
+
+// ============================================================
+// Menu page — the v2 ranked menu of protocols (replaces atlas-overview)
+//   - Table format with: #, Protocol, Evidence, Adoption, Cost, Rx, Try if..., Page
+//   - Treatments and Unlocks rendered as two separated sections
+// ============================================================
+
+#let menu-table(
+  accent: accents.default,
+  treatments: (),
+  unlocks: (),
+  title: "The menu",
+  intro: "Ranked by composite evidence weight. Start at #1 unless the decision page (next) sends you elsewhere. The first page of every chapter is the dose, brand, and cost — the rest is mechanism, story, and what to know.",
+) = {
+  set page(fill: brand.paper)
+  v(0.5cm)
+  text(size: 18pt, weight: "bold", font: fonts.body)[#title]
+  v(0.2cm)
+  text(size: 9.5pt, fill: brand.gray-soft, style: "italic")[#intro]
+  v(0.5cm)
+
+  let label-style(s) = text(size: 7pt, weight: "semibold", font: fonts.display, tracking: 0.06em, fill: brand.gray-soft)[#upper(s)]
+
+  let render-row(row, is-unlock: false) = {
+    let label-text = if is-unlock { "U" + str(row.number) } else { str(row.number) }
+    let label-fill = if is-unlock { brand.gray-soft } else { accent }
+
+    block(
+      width: 100%,
+      breakable: false,
+      stroke: (bottom: 0.4pt + brand.rule),
+      inset: (top: 10pt, bottom: 10pt, left: 0pt, right: 0pt),
+      {
+        // Top line: rank label + protocol name + page number (right-aligned)
+        grid(
+          columns: (1.0cm, 1fr, auto),
+          column-gutter: 0.3cm,
+          align: (left + horizon, left + horizon, right + horizon),
+          text(size: 15pt, weight: "bold", fill: label-fill, font: fonts.display)[#label-text],
+          text(size: 11.5pt, weight: "semibold")[#row.name],
+          text(size: 8.5pt, fill: brand.gray-soft, font: fonts.display)[p. #row.at("page", default: "")],
+        )
+
+        // Data line: dots + cost + Rx
+        v(0.2cm)
+        pad(left: 1.3cm, {
+          set text(size: 8.5pt)
+          if not is-unlock {
+            box[#label-style("Research") #h(0.18cm) #dots-rating(level: row.at("evidence", default: 3), accent: accent, size: 4.5pt)]
+            h(0.5cm)
+            box[#label-style("Adoption") #h(0.18cm) #dots-rating(level: row.at("adoption", default: 3), accent: accent, size: 4.5pt)]
+            h(0.5cm)
+            box[#label-style("Cost") #h(0.18cm) #text(weight: "semibold")[#row.at("cost", default: "")]]
+            h(0.5cm)
+            box[#label-style("Rx") #h(0.18cm) #text(weight: "semibold")[#row.at("rx", default: "")]]
+          } else {
+            box[#label-style("Cost") #h(0.18cm) #text(weight: "semibold")[#row.at("cost", default: "")]]
+            h(0.5cm)
+            box[#label-style("Rx") #h(0.18cm) #text(weight: "semibold")[#row.at("rx", default: "")]]
+          }
+        })
+
+        // Try-if line
+        v(0.18cm)
+        pad(left: 1.3cm, {
+          text(size: 9pt, style: "italic", fill: brand.gray-soft)[Try if: ]
+          text(size: 9pt, style: "italic")[#row.at("try-if", default: "")]
+        })
+      },
+    )
+  }
+
+  for r in treatments { render-row(r) }
+
+  if unlocks.len() > 0 {
+    block(breakable: false, width: 100%, above: 0.5cm, {
+      block(
+        width: 100%,
+        stroke: (top: 0.4pt + brand.rule, bottom: 0.4pt + brand.rule),
+        inset: (top: 7pt, bottom: 7pt),
+        text(
+          size: 8pt,
+          weight: "bold",
+          font: fonts.display,
+          tracking: 0.08em,
+          fill: brand.gray-soft,
+        )[#upper("Unlocks — read these if treatments keep failing")],
+      )
+      for u in unlocks { render-row(u, is-unlock: true) }
+    })
+  }
+
+  pagebreak()
+}
+
+// ============================================================
+// Decision page — the "try from the top unless..." override logic
+//   - Default rule, red-flag jump-aheads, stop-and-see-doctor flags
+// ============================================================
+
+#let decision-page(
+  accent: accents.default,
+  default-rule: "Start with #1. Try it for the timeline that chapter specifies. If it doesn't work, the chapter's *What didn't work looks like* block will tell you when to move on, and where to.",
+  jump-aheads: (),
+  stop-flags: (),
+) = {
+  set page(fill: brand.paper)
+  v(0.5cm)
+  text(size: 18pt, weight: "bold", font: fonts.body)[Where to start]
+  v(0.2cm)
+  text(size: 9.5pt, fill: brand.gray-soft, style: "italic")[A ranked list is only useful if you know when to skip ahead. This page tells you when.]
+  v(0.6cm)
+
+  text(weight: "semibold", size: 11pt, font: fonts.display)[Default]
+  v(0.1cm)
+  set par(leading: 0.7em)
+  [#default-rule]
+  v(0.55cm)
+
+  text(weight: "semibold", size: 11pt, font: fonts.display)[Jump ahead if…]
+  v(0.2cm)
+  for j in jump-aheads {
+    block(
+      fill: rgb("#F4F0E4"),
+      stroke: (left: 3pt + accent),
+      inset: (left: 9pt, right: 9pt, top: 8pt, bottom: 8pt),
+      radius: 2pt,
+      width: 100%,
+      below: 0.3cm,
+      {
+        set par(leading: 0.65em, first-line-indent: 0pt)
+        text(weight: "semibold", size: 9.5pt)[#j.condition]
+        linebreak()
+        text(size: 9pt, fill: brand.gray-soft)[→ #j.then]
+      },
+    )
+  }
+
+  if stop-flags.len() > 0 {
+    v(0.4cm)
+    block(
+      fill: rgb("#FCEEEA"),
+      stroke: (left: 3pt + rgb("#C0392B")),
+      inset: 10pt,
+      radius: 2pt,
+      width: 100%,
+      {
+        set par(leading: 0.65em, first-line-indent: 0pt)
+        text(weight: "bold", size: 9pt, font: fonts.display, tracking: 0.05em)[#upper("Stop and see a doctor — not this book")]
+        v(0.2cm)
+        for s in stop-flags {
+          text(size: 9pt)[• #s]
+          linebreak()
+        }
+      },
+    )
+  }
+
   pagebreak()
 }
 
@@ -542,6 +751,28 @@
     {
       set par(leading: 0.65em, first-line-indent: 0pt)
       text(weight: "bold", size: 9pt, font: fonts.display, tracking: 0.06em, fill: accent)[#upper("Cautions and interactions")]
+      v(0.28cm)
+      set text(size: 9pt)
+      body
+    },
+  )
+}
+
+// if-this-fails — the v2 "What didn't work looks like" block.
+//   Required in every protocol chapter. Tells the reader how to know this
+//   protocol isn't working for them, and which chapter to go to next.
+#let if-this-fails(accent: accents.default, body) = {
+  block(
+    fill: rgb("#F1ECDF"),
+    stroke: (left: 3pt + accent),
+    inset: 9pt,
+    radius: 2pt,
+    width: 100%,
+    above: 0.5cm,
+    below: 0.5cm,
+    {
+      set par(leading: 0.65em, first-line-indent: 0pt)
+      text(weight: "bold", size: 9pt, font: fonts.display, tracking: 0.06em, fill: accent)[#upper("If this doesn't work — where to go next")]
       v(0.28cm)
       set text(size: 9pt)
       body

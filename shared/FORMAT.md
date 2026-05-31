@@ -1,7 +1,7 @@
 # Canonical ebook format spec
 
 > The shared structural + visual template every book in the catalogue follows.
-> Last updated: 2026-05-23
+> Last updated: 2026-05-25 (v2 — intervention-led menu format)
 
 This spec is the leverage. Every condition-specific book (SIBO, reflux, CFS, LPR, Crohns, IBS, …) is an instance of this template with its content swapped in. Format consistency across the catalogue is what lets one reader trust the next book without re-validating the source.
 
@@ -11,11 +11,17 @@ This spec is the leverage. Every condition-specific book (SIBO, reflux, CFS, LPR
 
 ## Format thesis
 
-What we are: a publishing brand that synthesises **patterns of recovery from chronic conditions** — drawing on (a) publicly shared patient stories and (b) the peer-reviewed research literature — and presents the synthesis as a structured, beautifully-designed atlas the reader can bring to their own clinician.
+What we are: a publishing brand that gives readers with a chronic condition **a ranked menu of interventions to try, top to bottom** — drawing on (a) publicly shared patient stories and (b) the peer-reviewed research literature — presented as a structured, beautifully-designed atlas the reader can bring to their own clinician.
+
+**The reader's mental model:** "I have [condition]. I've been searching protocols for ages. Just give me a ranked list of what's worth trying, in what order, with what I need to know to try each one safely." The book opens with a 1-2 page menu, ranked. The reader picks #1, reads that chapter, tries it. If it fails, they move to #2.
+
+This re-centres the format around **interventions** (things to try), not phenotypes (kinds of patient). The toolkit for any chronic condition is finite; the protocols overlap less than the patient experiences do. Organising around interventions means each chapter is a distinct thing the reader can attempt, with no "didn't I just read this?" repetition.
 
 What we are not: medical professionals. Not curing, treating, or healing anything. Not platforming pseudoscience. Not reproducing anyone's individual story.
 
 The format must telegraph this positioning visually and structurally on every page.
+
+*Historical note:* original framing was "patterns of recovery from chronic conditions" — organised by phenotype. Rewritten 2026-05-25 after observing that phenotype-organised chapters share the same maintenance toolkit (prokinetics, LDN, low-FODMAP), producing visible repetition across the book. Intervention-led framing eliminates this by giving each shared tool exactly one home chapter.
 
 ---
 
@@ -26,97 +32,169 @@ Every book is built from these blocks in this order:
 ```
 01  Cover                                  brand-styled, condition title + accent colour
 02  Half-title page                        brand mark, book title, edition
-03  Copyright / colophon                   brand, year, ISBN if registered, set in [Typst body]
-04  How to read this book                  1 page — what the book is, what it isn't, who it's for
-05  Methodology disclosure                 1-2 pages — composites are synthesised, source process, citations
-06  How we ranked these                    1 page — composite evidence weight (corpus + rigour + research) explained
-07  Red-flag / see-a-doctor-now            1 page — condition-specific symptoms that require immediate care
-08  Glossary (front-loaded)                2-4 pages — the audience is novice but health-curious; defining terms up front lets the body chapters flow
-09  Atlas overview                         1-2 pages — the N patterns RANKED by evidence weight, one-line each, with a map/diagram
-10  Patterns                               N chapters ordered by composite evidence weight (see Pattern Chapter spec below)
-11  Cross-pattern reference table          1-2 pages — side-by-side: pattern × evidence dimensions × typical timeline × fit
-12  Questions for your clinician           printable worksheet, condensed from the per-chapter doctor-question sections
-13  Citations appendix                     full reference list, every cited paper with DOI
-14  About the brand                        1 page — who we are, what we do, what we don't claim to be
-15  Other books in this catalogue          1 page — cross-sell to other titles
+03  Copyright / colophon                   brand, year, ISBN if registered
+
+04  How to use this book                   1 page — the menu/decision/try-from-the-top model explained
+05  THE MENU                               1–2 pages — ranked protocol list, table form, scannable in 30s
+06  HOW WE RANKED                          1 page — composite weight (evidence + adoption) + safety/cost notes
+07  THE DECISION PAGE                      1 page — "Start at #1 unless [red flag] — then jump to chapter Y"
+08  Red-flag / see-a-doctor-now            1 page — condition-specific symptoms that require immediate care
+09  Methodology disclosure                 1 page — composites are synthesised, source process, citations
+10  Glossary (front-loaded)                2–4 pages — defining terms up front so body chapters flow
+
+11  Protocol chapters (TREATMENTS)         N chapters ordered by composite evidence weight
+                                           (see Protocol Chapter spec below)
+12  Unlock chapters (CHECK FIRST IF...)    1–3 short chapters — diagnostic correction, structural workup,
+                                           autoimmune workup — things to check when treatments keep failing.
+                                           Shorter than protocol chapters (4–5 pages each).
+
+13  Cross-protocol reference table         1–2 pages — side-by-side: protocol × evidence × cost × timeline
+14  Questions for your clinician           printable worksheet condensed from per-chapter doctor-questions
+15  Citations appendix                     full reference list, every cited paper with DOI
+
+16  EPILOGUE — Managed, not cured          4–6 pages — for readers who exhaust the menu. The destination
+                                           chapter: framing, lifestyle layer, long-term outlook.
+17  About the brand                        1 page
+18  Other books in this catalogue          1 page — cross-sell to other titles
 ```
 
-**Default N patterns per book = 10.** Honest reason: 10 is a marketing-friendly round number that's also where pattern-detection genuinely settles — beyond 10, additional "patterns" are usually sub-variants of the first 10. If a condition genuinely fits 8 or 12, use that; don't force a fit.
+**Default N protocol chapters per book = 5–8.** The number is determined by the toolkit, not a marketing constraint. SIBO has ~6 distinct treatment interventions + 3 unlocks. Reflux has ~7 treatments + 1 unlock. CFS will have ~6–7. Force-fitting to ten produces overlap, which is what this format explicitly fixes.
 
-**Patterns are ordered by composite evidence weight, not by narrative or taxonomic order.** The reader's primary question is "which of these is most likely to help me?" Ordering by weight answers that on the table of contents. See *How we ranked these* (page 06) and the per-chapter evidence dossier below.
+**Why protocols, not patterns:** the consumer ask is "what do I try?" not "which kind of patient am I?" Phenotype-organised books make the reader self-diagnose before they can use the book. Intervention-organised books let the reader start at #1 and work down. This is the format's actual leverage.
+
+**Protocols are ordered by composite evidence weight.** The reader's primary question is "what is most worth trying first?" Ordering by weight answers that on the table of contents. Cost / Rx-required / barrier are shown as columns in the menu so the reader can make their own trade-off but the *ranking* is evidence-led. See *How we ranked* (page 06) and the per-chapter evidence dossier below.
+
+**Unlock chapters are separated from protocols.** They're not "treatments to try" — they're checks ("did you confirm it's actually SIBO?", "have you imaged for structural causes?", "do you have an autoimmune condition driving this?"). The menu signposts them: "If you've tried #1 and #2 and they didn't work, read the Unlocks section before trying #3."
 
 ---
 
-## Pattern chapter spec
+## The Menu (page 05) — spec
 
-Each pattern chapter is **6–8 pages**, with the following blocks **always in this order**:
+The menu is the single most important page in the book. It is the buyer-promise made literal.
+
+**Format:** a table that fits on 1–2 pages. Each row is one protocol chapter. Columns:
+
+| # | Protocol | Evidence | Adoption | Cost | Rx? | Try if... | Page |
+|---|---|---|---|---|---|---|---|
+| 1 | Rifaximin | ★★★★★ | ★★★★★ | $$$ | Rx | first-line, H₂-dominant | 28 |
+| 2 | Rifaximin + Neomycin | ★★★★ | ★★★ | $$$ | Rx | methane-dominant (IMO) | 36 |
+| 3 | Herbal (Candibactin / Dysbiocide) | ★★★ | ★★★ | $$ | OTC | antibiotic-averse, post-C-diff | 44 |
+| 4 | The motility layer | ★★★★ | ★★★★ | $–$$$ | Mixed | relapse prevention / round 2 | 52 |
+| 5 | Elemental diet | ★★★★ | ★★ | $$$$ | Supervised | refractory after kill phases | 60 |
+| 6 | High-Dose Sulfur (MSM) | ★ | ★★ | $ | OTC | H₂S phenotype | 68 |
+| — | **Unlocks** (if treatments keep failing) | | | | | | |
+| U1 | It wasn't SIBO (diagnostic redo) | — | — | $$ | Rx | recurrent relapse | 78 |
+| U2 | Structural workup | — | — | $$ | Rx | post-surgical, gastroparesis | 84 |
+| U3 | Autoimmune driver workup | — | — | $$ | Rx | Hashi/scleroderma/post-COVID | 90 |
+
+**Design rules:**
+- The menu is **the table of contents**, not in addition to one. Page numbers on the right are the navigation.
+- One row per chapter. No nested sub-options in the table — those live inside each chapter.
+- Evidence stars and adoption stars come from the same composite formula used for ranking. Both shown so the reader sees the basis.
+- Cost column uses `$ / $$ / $$$ / $$$$` (rough monthly cost in USD; defined on the *How we ranked* page).
+- "Rx?" column: `OTC` / `Rx` / `Supervised` / `Surgical`. One word, scannable.
+- "Try if..." is the *only* phenotype hint. One short clause per row. Reader who matches the clause should consider that row higher in their personal order; reader who doesn't match still tries top-down as default.
+- Unlocks are visually separated with a divider row and prefixed `U1, U2…` so they're never confused with the ranked treatment menu.
+
+---
+
+## The Decision Page (page 07) — spec
+
+One page. Decision-tree visual ideal; bullet list acceptable. Purpose: tell the reader when to *not* just follow the ranked order.
+
+**Required content:**
+
+- **Default:** "Start with #1. If it doesn't work after [protocol-specific timeline], move to #2. Keep going."
+- **Red-flag jump-aheads** (3–6 bullets):
+  - "If you've already tried #1 twice with no lasting result → read U1 (diagnostic redo) before trying #3"
+  - "If you have a diagnosed autoimmune condition (Hashimoto's, scleroderma, post-COVID) → read U3 first"
+  - "If you've had abdominal surgery, gastroparesis, or imaging-confirmed structural cause → read U2 first"
+  - "If you cannot take antibiotics (C-diff history, intolerance) → start at #3 instead of #1"
+- **Stop-and-see-a-doctor flags:** "Blood in stool, unintended weight loss, fever, severe pain → see your doctor before trying anything in this book." (Mirrors the red-flag page; redundancy is intentional.)
+
+The decision page exists because a flat ranked list under-serves readers who already know something about their situation. It's the bridge between "ranked menu" and "personalised order."
+
+---
+
+## Protocol chapter spec
+
+Each protocol chapter is **6–8 pages**, with the following blocks **always in this order**. The defining shift from the v1 ("pattern chapter") spec is that **the actionable page comes first** — a reader who only reads page 1 of the chapter still has the dose, brand, cost, and timeline they need to talk to their doctor.
 
 ```
-1. Pattern title page                      ~½ page
-   - Pattern rank in the atlas ("Path 3 of 10")
-   - Pattern name ("Antimicrobial-then-maintenance")
-   - One-line summary
+1. Protocol title page                     ~½ page
+   - Protocol rank ("Try this 3rd")
+   - Protocol name ("Herbal antimicrobials")
+   - One-line summary ("Botanical alternative to Rifaximin; comparable normalisation rates")
    - Accent-colour band across top
 
-2. Evidence dossier                        ~½ page, boxed at top of next page
-   - The transparent ranking the chapter's position in the atlas is based on
-   - Three rows, each with a 1-5 dot rating + one-line explanation:
+2. THE ACTIONABLE PAGE                     1 page — the dose / brand / cost / timeline panel
+   - One or more protocol-detail blocks stacked:
+     * Dose, frequency, duration, form
+     * Brand name (+ commercial disclosure where applicable, + generic equivalent + rough cost)
+     * Where to get it (Rx route, OTC retailer, compounding pharmacy)
+     * Typical timeline (when readers report seeing results; when to call it not-working)
+   - Framed as *description* of what supporting stories / published protocols specify, not advice
+   - This is the page the reader photographs to bring to their doctor — it must stand alone
+   - Rendered via shared/template.typ `protocol-detail()`
+   - Multiple protocol-detail blocks per chapter where the protocol has sub-options
+     (e.g. Antimicrobial chapter: Rifaximin block + Rifaximin+Neomycin block + Herbal block)
+
+3. Evidence dossier                        ~½ page, boxed at top of page 2
+   - The transparent basis for this chapter's rank in the menu
+   - Three rows, each with a 1–5 dot rating + one-line explanation:
      * IN OUR CORPUS    — N stories cite this as their primary recovery path
      * STORY RIGOUR     — median documentation quality across supporting stories
      * RESEARCH BACKING — strength of peer-reviewed support
-   - Composite ordering: in_corpus × 1 + rigour × 1 + research × 2, ties broken by research
+   - Composite weight: `(corpus × 1.5) + rigour + research`, ties broken by corpus
    - Rendered via shared/template.typ `evidence-dossier()`
 
-3. Quick-look fact box                     ~½ page, boxed below the evidence dossier
-   - Typical timeline (eg. "6-12 weeks active phase")
-   - Protocols / supplements mentioned (just names, not doses)
-   - Who this pattern tends to fit (eg. "post-Rifaximin relapsers")
-   - Key risk to know about
+4. Why this works                          ~1 page
+   - Mechanism, explained at brain-fog-friendly reading level
+   - When it works best (subtype, phenotype, prior treatments tried)
+   - When it doesn't (signpost to the next protocol the reader should consider)
+   - Diagrams allowed here; full-bleed mechanism illustration optional
 
-3a. Protocol detail blocks                 1 per discrete protocol step (default 2-3 per chapter)
-   - The exact specifics the reader needs: dose, frequency, duration, form, brand, cost, source
-   - Framed as *description* of what the supporting stories / published protocols specify, not advice
-   - Each block names a single protocol component (e.g. "Rifaximin", "Atrantil", "Low-FODMAP elimination")
-   - Pattern sequences (e.g. Rifaximin → prokinetic → diet phase) get one block per step
-   - Compliance: cautions box at end of chapter covers protocol-level risks; protocol-detail blocks state facts
-   - Rendered via shared/template.typ `protocol-detail()`
-
-4. The composite                           2-3 pages, narrative prose
-   - Fictional composite character (clearly labeled as composite at chapter open)
-   - Reads like a feature article — beginning (diagnosis / pain), middle (path tried), end (where they are now)
+5. The composite                           2 pages, narrative prose
+   - Fictional composite character (clearly labelled as composite at chapter open)
+   - Reads like a feature article — beginning (where they were), middle (the protocol),
+     end (where they are now)
    - Specifics about supplements/protocols are *described*, never prescribed
    - Cite research inline as footnotes [^1] when claims are made
+   - Shorter than the v1 spec's 2–3 pages — trust-building, not the centrepiece
 
-5. Diagram                                 1 page, full-bleed
-   - Pattern-specific: timeline, decision tree, mechanism, or path-map
-   - Brand-consistent style (line-art, single accent colour)
-   - Always include a one-line caption + source if data-driven
+6. What "didn't work" looks like           ~½ page, boxed
+   - How a reader will know this protocol isn't working for them
+   - Timeline for calling it ("If after N weeks you don't see X, this isn't your pattern")
+   - Explicit signpost to the next 1–2 chapters by number and title
+   - This block is what makes the "try from the top, work down" UX function
 
-6. What the research actually says         1-2 pages
-   - 3-6 peer-reviewed papers relevant to this pattern
+7. What the research actually says         ~1 page
+   - 3–6 peer-reviewed papers relevant to this protocol
    - Paraphrased findings (no verbatim quotes longer than 1 sentence)
    - DOI links for every citation
    - When studies disagree, say so explicitly
-   - Closing line: "This is what's in the literature. Your situation is yours."
 
-7. Cautions + interactions                 ½ page, boxed
+8. Cautions + interactions                 ½ page, boxed
    - Supplement/drug interactions to know about
-   - Conditions / medications that make this pattern unsuitable
+   - Conditions / medications that make this protocol unsuitable
    - When professional supervision is required (e.g. elemental diet)
+   - Commercial-disclosure note where the protocol developer also sells the supplement
 
-8. Questions for your doctor               ½ page, numbered list
-   - 5-8 specific questions a reader could bring to their next appointment about this pattern
+9. Questions for your doctor               ½ page, numbered list
+   - 5–8 specific questions a reader could bring to their next appointment about this protocol
    - Framed as *open* questions, not leading ones
-   ("What would tell you that this pattern fits my case?" not "Should I try Rifaximin?")
+     ("What would tell you that this protocol fits my case?" not "Should I take Rifaximin?")
 
-9. Notes                                   ½ page, ruled lines
-   - Printable space for the reader's own notes about this pattern
-   - Yes, even in the PDF — readers print these
+10. Notes                                  ½ page, ruled lines
+    - Printable space for the reader's own notes
+    - Yes, even in the PDF — readers print these
 ```
 
-A pattern chapter that omits any of blocks 1, 2, 3, 3a, 6, 7, 8 is incomplete and not ready to publish. Blocks 4, 5, 9 are required-by-default but can be condensed if the pattern genuinely doesn't support them (no narrative composite for a pattern that's purely diagnostic, for instance).
+A protocol chapter that omits any of blocks 1, 2, 3, 6, 7, 8, 9 is incomplete and not ready to publish. Blocks 4, 5, 10 are required-by-default but can be condensed if the protocol genuinely doesn't support them.
 
-**On block 3a (Protocol detail) — the most important rule:** patterns without exact protocol detail are abstract and unhelpful. *"Antimicrobial therapy"* is not a usable instruction; *"Rifaximin 550mg three times daily for 14 days, then prucalopride 1mg nightly indefinitely"* is. The reader is buying the book to know what to actually consider doing (with their doctor) — give them that. The compliance line is description vs prescription, not specificity vs vagueness. Specific protocols described as *"what the published protocol calls for"* or *"what the supporting stories report taking"* are allowed; specific protocols prescribed as *"take this"* are not.
+**On block 2 (The Actionable Page) — the most important rule:** the reader is buying the book to know *what to actually consider doing*. A chapter where the dose and brand are buried on page 4 fails the brief. The actionable page is the first content page (after the title) and contains every operational fact: dose, frequency, duration, form, brand, generic equivalent, cost, where to obtain it, timeline. *"Antimicrobial therapy"* is not a usable instruction; *"Rifaximin 550 mg three times daily for 14 days, then prucalopride 1 mg nightly indefinitely (alternative: ginger + artichoke extract 1 capsule before meals if Rx is a barrier)"* is. Specificity is required, framing as *"what the supporting stories report taking"* or *"what the published protocol calls for"* preserves compliance.
+
+**On block 6 (What "didn't work" looks like) — new in v2 spec:** this block is the difference between a phenotype-organised book and an intervention-organised book. A phenotype book never needs to tell the reader to move on because each chapter is a *different patient*. An intervention book MUST tell the reader when to move on, because the reader is moving sequentially through interventions. Skipping this block leaves the reader stuck on one chapter, which defeats the purpose of the ranked-menu format.
 
 ### Practitioner-brand protocols — commercial disclosure + generic equivalents
 
@@ -144,7 +222,9 @@ Composite weight = `(in_corpus × 1.5) + rigour + research`. Corpus is weighted 
 
 *Historical note:* this formula replaced an earlier `corpus + rigour + (research × 2)` weighting on 2026-05-24. The original double-weighted research as a defence against ranking pseudoscience high. The recalibration acknowledges that the book's premise (the catalogue's actual promise to readers) is patient-experience synthesis backed by research, not the inverse. Pseudoscience exclusion is now handled separately via per-product `COMPLIANCE.md` exclusion lists — we don't need formula-level penalty to keep MMS / urine therapy / extended dry fasting out of the book.
 
-**Honest framing for the reader:** the methodology page (06) explains that corpus counts are not population-level claims — they are signal about which patterns the patient community most commonly describes, not clinical prevalence. The reader gets a ranked atlas of *what is most likely to be worth investigating* given current public + research signal, not a clinical prescription.
+**Honest framing for the reader:** the methodology page (09) explains that corpus counts are not population-level claims — they are signal about which protocols the patient community most commonly describes, not clinical prevalence. The reader gets a ranked menu of *what is most likely to be worth investigating* given current public + research signal, not a clinical prescription.
+
+**Cost and barrier are not in the ranking formula — they are columns in the menu.** A reader who can't afford or access Rifaximin (Rx-only, ~$2,000 retail in US, lower with insurance) still needs to see it ranked #1 by evidence — and then see in the cost/Rx columns that this is a high-barrier #1. The decision page tells them they can start at #3 (herbal, OTC) if Rx is genuinely blocked. We do not fake-rank by barrier because that produces an order that doesn't match clinical evidence; we surface barrier as a visible trade-off and let the reader choose.
 
 ---
 
@@ -214,6 +294,10 @@ Every full-AI poster must be proofread before shipping. Specifically verify:
 - URL correct (patternatlas.press/sibo)
 
 If any text fails QA, regenerate the whole poster. Iteration cost is ~$0.25/regen at high quality — affordable. Never ship a poster with a wrong dose or garbled drug name.
+
+**Generator note (2026-05-31):** the original SIBO posters were made with OpenAI `gpt-image-2` via `tools/gen-image.mjs`, but that pipeline needs `OPENAI_API_KEY` in `.env.local` — which is currently absent. The working generator is now the **nanobanana MCP (Gemini 3 Pro Image, `model_tier: "pro"`)**, which self-authenticates. In practice it rendered poster text *more* reliably than gpt-image: across 7 SIBO v2 posters at `resolution: "2k"`, `aspect_ratio: "2:3"`, every drug name, dose, and citation year was correct on the first generation, including a "LOW-DOSE NALTREXONE" small-caps tag that gpt-image used to garble. Spell out 3-letter acronyms in small-caps anyway as a cheap insurance. 2k output is ~1696×2528 (~205 DPI at A4) — fine for a home-printed bundle; use `resolution: "4k"` for premium print, then re-run text QA (regeneration is non-deterministic).
+
+**Poster labels are baked into the pixels — a format version bump means *regenerate*, not rename.** When the SIBO atlas went v1→v2 (phenotype "patterns" → ranked "protocols"/"unlocks"), every poster's top band still read "PATTERN N OF 10" inside the image. Renaming `pattern-04.png` → `protocol-03.png` leaves a wrong label embedded. **Rule:** on any version bump that changes chapter vocabulary or numbering, the affected posters must be regenerated (or label-edited), never just renamed. Carry-over posters are carry-over *content*, not carry-over *files*.
 
 **Tooling:**
 - Poster prompt source: `tools/prompts/poster-pattern-N-full-ai.txt` (full prompt encoding layout + content + style)
@@ -311,6 +395,8 @@ If new content shows a phantom indent on any line, the first thing to check is w
 - **Pattern labels (atlas-overview, preview-end, book chapter rank tags) stack ABOVE the title, not beside it.** Side-by-side label+title in a 2-column grid reads as a SaaS dashboard. Stacked reads as book typography. Always stack.
 - **Evidence dossier rows are dots-and-label-inline, description full-width below.** Not a 3-column (label | dots | description) table. The 3-column layout creates dead space and disconnected lanes. The compact stacked unit is what works.
 - **Title case for content labels inside boxes** (e.g. *In our corpus*), not SCREAMING SMALL-CAPS. Reserve uppercase tracking for the box's outer title (e.g. *EVIDENCE FOR THIS PATTERN*) and field labels in tables (e.g. *DOSE*). Don't use it for content-level headings.
+- **Composite narratives use 1–2 flowing sections, not a stack of tiny H2 sub-headers.** The v1 SIBO chapters chopped each composite into 5–6 mini-sections ("The history that should have been a clue", "The right question, finally asked", "One year on", …). Each H2 forces vertical spacing and a visual break, so a short story ballooned to 7 pages and read as over-structured — a slide deck, not prose. **Rule:** a composite story is one `== The composite — <Name>, <one-line situation>` section of flowing paragraphs (a second H2 only if there's a genuine pivot). Reserve H2s for the structural blocks (Why this works, What the corpus tells us, the boxes). This alone took the unlock/epilogue chapters from ~7pp toward the 4–6pp spec target without cutting any boxes. Closing essays (epilogue) should read as continuous prose, not a sectioned chapter.
+
 - **Box headers should be the discriminator, not the category.** If every block of a kind carries the same generic header (e.g. every protocol-detail block originally said *"PROTOCOL DETAIL"* in bold), that header is communicating nothing — every block looks the same at a glance, and the discriminating info (which protocol is this? which step in the sequence?) is buried in smaller gray text. **Rule:** the prominent visual header for each block instance should be whatever distinguishes it from sibling blocks. For protocol-detail: the sequence position (*"STEP 1 OF 3 · KILL PHASE"*, *"OPTION A · KILL PHASE"*). The category/classification can remain present, but demoted to a smaller secondary tag. Apply this principle to any future structured-box helper.
 
 - **Don't use `auto`-width label columns for label-value layouts.** The 2-column table approach (`columns: (auto, 1fr)`) makes the label column fit to its widest content, creating a giant gap between short labels (DOSE) and short values (550 mg). Visually it looks like the value floats disconnected from the label. **Rule:** when laying out label-value rows in a structured box, use a **fixed-width label column** (`3.2cm` is the locked value for protocol-detail; adjust proportionally for other box widths). Short values land close to labels, predictably. Long values wrap into the value column without the label getting pushed around.
@@ -357,6 +443,14 @@ Implementation-level traps that won't fail-loud:
 
 - **Consecutive structured blocks need explicit spacing.** Stack two `protocol-detail` blocks (or any structured-box helpers) directly and they butt up against each other with zero vertical gap. **Rule:** the structured-box helpers in `shared/template.typ` set `below: 0.5cm` on their inner `block()` call so consecutive blocks have natural breathing room. If you write a new structured-box helper or call `block(...)` directly in chapter content, include `below: 0.5cm` (or equivalent `v()` after the call) so the spacing doesn't collapse.
 
+- **Three-letter acronyms in small-caps labels get garbled by gpt-image.** "STEP 2 · LDN BRIDGE" rendered as "STEP 2 · LON BRIDGE" — the D read as O. The model misreads tightly-kerned three-letter acronyms inside small-caps labels (LDN, MMC, IBS, IMO all candidates). **Rule:** in AI-generated poster prompts, spell out the acronym in the small-caps label (`LOW-DOSE NALTREXONE` not `LDN BRIDGE`) and let the acronym appear in the larger headline below where rendering is more reliable. Decouples the failure surface.
+
+- **"Compiled cleanly" is not "looks right." Visual inspection is required after every layout change.** Typst will compile a page where the Protocol column is so narrow the words wordwrap into "An-timi-crobial path-way" — no errors, no warnings, looks fine to the typesetter, looks awful to a human. **Rule:** after any change to a `table()`, `block()`, column-width, or page-layout helper, render the affected pages to PNG and Read them. Glancing at one page is not enough; render every page the helper touches (a table that splits across pages can break in different ways on each side of the split). When reporting work as complete, include the screenshot in the response — *"here's how it renders"* — not just *"it compiles."* The cost of one extra render call is ~2 seconds; the cost of shipping a layout bug to Matt is a loop of frustration.
+
 ## Versioning
 
-This spec is `v1`. Any change to the chapter structure or compliance rules is a **major version bump** and triggers a retrofit decision for already-published books. Changes to visual styling (colours, type) are minor and can roll forward without retrofitting. Updates to the *Design rules* section above are minor — they are learnings codified, not structural changes.
+This spec is `v2` (bumped 2026-05-25). v1 was phenotype-organised ("patterns of recovery"); v2 is intervention-organised ("ranked menu of treatments to try"). The bump was triggered by observing maintenance-tool overlap (LDN, prokinetics, low-FODMAP) across multiple phenotype-organised chapters during SIBO Atlas chapter review — see *Format thesis* historical note.
+
+**v1 → v2 migration:** SIBO Atlas is being retrofitted to v2 in flight (chapter content drafted under v1, restructure in progress). Reflux Atlas (book #2) will be drafted under v2 from the start. No published books exist yet, so no retrofit decisions are needed for already-shipped material.
+
+Any future change to the chapter structure or compliance rules is a **major version bump** and triggers a retrofit decision for already-published books. Changes to visual styling (colours, type) are minor and can roll forward without retrofitting. Updates to the *Design rules* section above are minor — they are learnings codified, not structural changes.

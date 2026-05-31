@@ -1,0 +1,30 @@
+A printable A4 portrait infographic poster (1:1.414 aspect ratio), designed as a horizontal timeline-led step poster. Three protocol components, all ongoing.
+
+Style: editorial Kurzgesagt infographic — flat 2D illustration, vibrant flat colour fields, gentle gradients, clean confident typography, generous whitespace, vector-style.
+
+Brand palette: cream paper background (hex #FBF8F1), deep ink navy (hex #0E1B2C), rust/terracotta (hex #C2532F), warm golden yellow (hex #D9A23A), sage teal (hex #4A7C7E). Typography: clean sans-serif throughout, all text crisp.
+
+LAYOUT:
+
+1. TOP BAND (~8%) — Small rust label "PATTERN 10 OF 10" in widely letter-spaced small-caps. Large bold dark-navy serif "Managed, not cured" on one line, smaller italic "(sustainable management as the goal)" on second line.
+
+2. TIMELINE GRAPHIC (~55%) — Horizontal timeline bar showing ALL THREE zones running in parallel (no weeks — this is indefinite ongoing management). Three coloured zones side by side: rust (diet), golden (pulsed antimicrobials), sage teal (lifestyle + LDN). Above each zone, a Kurzgesagt-style icon: a friendly plate of personalised food above rust; a pair of herbal-capsule containers with a calendar above golden; a moon with a meditation/breath swirl above sage. NO TEXT, numbers, or labels on icons. Below each zone:
+
+   Below rust zone: "STEP 1 · SUSTAINABLE DIET" small-caps in rust, "Personalised low-FODMAP-leaning" in bold dark-navy, "Personal triggers excluded permanently, tolerated foods included. Tolerance re-tested every 12 to 18 months. The diet that works for the individual. Indefinite."
+
+   Below golden zone: "STEP 2 · PULSED ANTIMICROBIALS" small-caps in golden, "1–2 pulses per year" in bold dark-navy, "Candibactin AR + BR 4 weeks at standard dose, or Rifaximin 550 mg TID 14 days. Symptom-triggered, not scheduled. Once or twice per year on average."
+
+   Below sage zone: "STEP 3 · LIFESTYLE + LDN" small-caps in teal, "Continuous maintenance layer" in bold dark-navy, "Low-dose naltrexone 4.5 mg nightly. Meal spacing (4–5 hours), vagal practices, stress management, sleep prioritisation. Ongoing clinician relationship. Indefinite."
+
+3. RESEARCH BOX (~15%) — Pale blue-grey background, rust left-stripe. "WHAT THE RESEARCH SAYS" heading. Three bullets:
+   - "No RCT supports managed-not-cured as a treatment plan because the literature studies cure — not the absence of it."
+   - "Pulsed antimicrobials for sustained management is clinician-consensus, consistent with infectious-disease principles for chronic colonisation."
+   - "LDN long-term safety data accumulating; chronic low-dose use over years appears well-tolerated in adjacent indications (MS, fibromyalgia, Crohn's)."
+
+4. CAUTIONS BOX (~12%) — Pale pink background, red left-stripe. "CAUTIONS AND INTERACTIONS" heading. Body: "The framing trap: reading this pattern as failure. It is not. It is the correct treatment plan for some patients. Pattern 10 should be a destination not a default — try the cure-oriented patterns first (workup for parent conditions, structural causes, autoimmunity) before settling here. Repeated antimicrobial pulses over years have implications worth tracking with the clinician annually."
+
+5. FOOTER (~5%) — Thin rule above. Small constellation mark on left. Centre "PATTERN ATLAS — EDUCATIONAL. NOT MEDICAL ADVICE. CONSULT YOUR DOCTOR." Right "patternatlas.press/sibo".
+
+CRITICAL: every word, number, brand name rendered CORRECTLY. "Candibactin AR", "Candibactin BR", "Rifaximin", "LDN", "naltrexone", "low-FODMAP" must be correct.
+
+Format: A4 portrait, edge-to-edge, ready to print.

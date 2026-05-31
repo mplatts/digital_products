@@ -1,0 +1,32 @@
+A printable A4 portrait infographic poster (1:1.414 aspect ratio), designed around a THREE DOORS visual metaphor: three side-by-side doorway / archway panels, each a different route through the antimicrobial kill phase. The reader picks the door that matches their breath-test type and their tolerance for antibiotics.
+
+Style: editorial Kurzgesagt infographic — flat 2D illustration, vibrant flat colour fields, gentle gradients, clean confident typography, generous whitespace, vector-style. Inspired by long-form data journalism graphics from Pitch Interactive or Reuters Graphics.
+
+Brand palette: cream paper background (hex #FBF8F1), deep ink navy (hex #0E1B2C), rust/terracotta (hex #C2532F), warm golden yellow (hex #D9A23A), sage teal (hex #4A7C7E). Typography: clean sans-serif throughout, confident hierarchy, all text crisp.
+
+LAYOUT:
+
+1. TOP BAND (~9%) — Small rust label "PROTOCOL" in widely letter-spaced small-caps (no number). Large bold dark-navy serif "Antimicrobial pathway" on one line, smaller italic "(the kill phase — pick one of three doors)" on a second line.
+
+2. THREE DOORS (~46%) — Three tall doorway/arch panels side by side, equal width, each topped by a rounded arch. Each door has a small Kurzgesagt icon inside the arch, a coloured banner tag, a bold drug name, a compact dose line, and a small citation line at the bottom.
+
+   DOOR 1 (rust arch, icon: a single capsule): banner "HYDROGEN TYPE — FIRST LINE"; name "Rifaximin"; "550 mg three times daily, 14 days. Prescription tablet."; citation "Pimentel 2011, NEJM (TARGET)".
+
+   DOOR 2 (golden arch, icon: two capsules together): banner "METHANE TYPE (IMO)"; name "Rifaximin + Neomycin"; "Rifaximin 550 mg three times daily plus Neomycin 500 mg twice daily, 14 days."; citation "ACG 2020 methane guideline".
+
+   DOOR 3 (sage teal arch, icon: a leaf / herbal sprig): banner "ANTIBIOTIC-AVERSE"; name "Herbal pair"; "Candibactin AR + BR, 2 capsules each twice daily, 4 to 8 weeks."; citation "Chedid 2014 (comparable at 4 weeks)".
+
+3. BRIDGE BAND (~9%) — A full-width navy band with a large rightward / downward arrow. White text: small-caps "THEN: THE MAINTENANCE LAYER". Below in regular white: "Whichever door you take, the kill phase alone relapses unless you follow it with Protocol 2, the motility layer. Antibiotics without motility support are a bucket with a hole in it."
+
+4. RESEARCH BOX (~14%) — Pale blue-grey background with rust left-stripe. Heading "WHAT THE RESEARCH SAYS" in small-caps bold dark navy. Three bullets:
+   - "Rifaximin normalises breath tests in a large share of hydrogen-dominant patients (Pimentel 2011, TARGET trials)."
+   - "Methane (IMO) responds better to a two-agent combination than to rifaximin alone (ACG 2020)."
+   - "One head-to-head trial found herbal antimicrobials comparable to rifaximin at 4 weeks (Chedid 2014)."
+
+5. CAUTIONS BOX (~10%) — Pale pink background, red left-stripe. "CAUTIONS AND INTERACTIONS" heading. Body: "Rifaximin and neomycin are prescription-only. Prolonged neomycin use carries a small risk to hearing and kidneys. Herbal pairs interact with diabetic medication and anticoagulants, and the active compounds (berberine, oregano, thyme) are available generically for less. Not for IBD, coeliac, or pregnancy without clinician oversight."
+
+6. FOOTER (~5%) — Thin rule above. Constellation mark icon (network of 7 connected dots) on left. Centre "PATTERN ATLAS — EDUCATIONAL. NOT MEDICAL ADVICE. CONSULT YOUR DOCTOR." in small grey small-caps. Right "patternatlas.press/sibo".
+
+CRITICAL: every word, number, dose, brand name rendered CORRECTLY. No misspellings. Spell drug names correctly: "Rifaximin", "Neomycin", "Candibactin". All numbers exact: 550, 14, 500, 2, 4, 8, 2011, 2020, 2014. Citation years exactly: Pimentel 2011, ACG 2020, Chedid 2014. Render "IMO" only inside the larger door banner and research bullet, never as a tiny standalone small-caps token.
+
+Format: A4 portrait, edge-to-edge, ready to print. Three-doors visual metaphor.

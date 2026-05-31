@@ -1,0 +1,30 @@
+A printable A4 portrait infographic poster (1:1.414 aspect ratio), designed as a horizontal timeline-led step poster. Three protocol steps along a continuous timeline from week 0 to ongoing maintenance.
+
+Style: editorial Kurzgesagt infographic — flat 2D illustration, vibrant flat colour fields, gentle gradients, clean confident typography, generous whitespace, vector-style.
+
+Brand palette: cream paper background (hex #FBF8F1), deep ink navy (hex #0E1B2C), rust/terracotta (hex #C2532F), warm golden yellow (hex #D9A23A), sage teal (hex #4A7C7E). Typography: clean sans-serif throughout, all text crisp.
+
+LAYOUT:
+
+1. TOP BAND (~8%) — Small rust label "PROTOCOL" in widely letter-spaced small-caps. Large bold dark-navy serif "The elemental diet" on one line, smaller italic "(medically-supervised reset)" on second line.
+
+2. TIMELINE GRAPHIC (~55%) — Horizontal timeline bar, three coloured zones: rust (elemental, weeks 0-2 or 0-3), golden (refeeding, weeks 2-8), sage teal (maintenance, ongoing). Week markers (0, 2, 4, 8, 12+). Above each zone, a Kurzgesagt-style icon: a friendly drinking glass with a straw above rust; a bowl of soft food (bone broth + simple ingredients) above golden; a small pill bottle with a moon above sage. NO TEXT, numbers, or labels on icons. Below each zone:
+
+   Below rust zone: "STEP 1 · ELEMENTAL" small-caps in rust, "Sole nutrition (formula only)" in bold dark-navy, "Vivonex Plus, Physician's Elemental Diet, or homemade equivalent. 14 to 21 days, medically supervised. Pimentel 2004 reports 80 percent breath-test normalisation."
+
+   Below golden zone: "STEP 2 · REFEEDING" small-caps in golden, "Structured reintroduction" in bold dark-navy, "Bone broth and easily-digested proteins on days 1 to 3; soft proteins and easy carbs days 3 to 7; gradual reintroduction over 4 to 6 weeks. Siebecker biphasic refeeding chart."
+
+   Below sage zone: "STEP 3 · MAINTENANCE" small-caps in teal, "Prokinetic + modified diet" in bold dark-navy, "Low-dose erythromycin 50 mg, prucalopride 1 mg, or LDN 4.5 mg nightly. Continued modified diet. Ongoing."
+
+3. RESEARCH BOX (~15%) — Pale blue-grey background, rust left-stripe. "WHAT THE RESEARCH SAYS" heading. Three bullets:
+   - "80 percent breath-test normalisation in the Pimentel 2004 elemental diet study (PubMed 14991366)."
+   - "Real-world clinic populations show 50 to 70 percent normalisation, reflecting dropout and variable adherence."
+   - "Long-term durability is thin in the literature; follow-up windows are typically 6 months or less."
+
+4. CAUTIONS BOX (~12%) — Pale pink background, red left-stripe. "CAUTIONS AND INTERACTIONS" heading. Body: "Refeeding syndrome (sudden drop in phosphorus, magnesium, potassium) is the headline risk; electrolyte checks at days 7 and 14 of elemental and days 1, 3, 7 of refeeding are standard safeguards. Palatability-driven dropout is the most common failure mode (the 'day-7 wall'). Vivonex Plus contains corn syrup solids and is unsuitable for corn-sensitive patients. Do not improvise homemade recipes. Contraindicated in pregnancy, severe kidney impairment, eating disorder history, type 1 diabetes without endocrinology supervision, current chemotherapy."
+
+5. FOOTER (~5%) — Thin rule above. Small constellation mark on left. Centre "PATTERN ATLAS — EDUCATIONAL. NOT MEDICAL ADVICE. CONSULT YOUR DOCTOR." Right "patternatlas.press/sibo".
+
+CRITICAL: every word, number, brand name rendered CORRECTLY. "Vivonex", "Pimentel 2004", "Siebecker", "erythromycin", "prucalopride", "LDN" must be correct.
+
+Format: A4 portrait, edge-to-edge, ready to print.

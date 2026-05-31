@@ -1,0 +1,30 @@
+A printable A4 portrait infographic poster (1:1.414 aspect ratio), designed as a horizontal timeline-led step poster. Three protocol steps along a continuous timeline from week 0 to ongoing maintenance.
+
+Style: editorial Kurzgesagt infographic — flat 2D illustration, vibrant flat colour fields, gentle gradients, clean confident typography, generous whitespace, vector-style.
+
+Brand palette: cream paper background (hex #FBF8F1), deep ink navy (hex #0E1B2C), rust/terracotta (hex #C2532F), warm golden yellow (hex #D9A23A), sage teal (hex #4A7C7E). Typography: clean sans-serif throughout, all text crisp.
+
+LAYOUT:
+
+1. TOP BAND (~8%) — Small rust label "PATTERN 7 OF 10" in widely letter-spaced small-caps. Large bold dark-navy serif "Herbal, biphasic" on one line, smaller italic "(Chedid 2014 antibiotic alternative)" on second line.
+
+2. TIMELINE GRAPHIC (~55%) — Horizontal timeline bar, three coloured zones: rust (kill phase, weeks 0-8), golden (reinoculation, weeks 8-14), sage teal (maintenance, ongoing). Week markers (0, 4, 8, 14, ongoing). Above each zone, a Kurzgesagt-style icon: two herb leaves with capsules above rust; a friendly probiotic-cell creature with a plate of food above golden; a small alarm clock with a tablet above sage. NO TEXT, numbers, or labels on icons. Below each zone:
+
+   Below rust zone: "STEP 1 · KILL PHASE" small-caps in rust, "Candibactin AR + BR (or Dysbiocide + FC-Cidal)" in bold dark-navy, "2 capsules of each, twice daily with meals, 4 to 8 weeks. Metagenics or Biotics Research practitioner channel. Chedid 2014 head-to-head with Rifaximin showed comparable normalisation."
+
+   Below golden zone: "STEP 2 · REINOCULATION" small-caps in golden, "Probiotics + structured diet" in bold dark-navy, "Saccharomyces boulardii 5 billion CFU daily + spore-based Bacillus probiotics. Siebecker biphasic diet's slow reintroduction over 4 to 8 weeks."
+
+   Below sage zone: "STEP 3 · MAINTENANCE" small-caps in teal, "Continued probiotic + LDN" in bold dark-navy, "Maintenance-dose probiotic ongoing. Low-dose naltrexone 4.5 mg nightly as prokinetic/anti-inflammatory layer. Indefinite."
+
+3. RESEARCH BOX (~15%) — Pale blue-grey background, rust left-stripe. "WHAT THE RESEARCH SAYS" heading. Three bullets:
+   - "Chedid et al. 2014 (Global Advances in Health and Medicine) — Candibactin AR+BR and Dysbiocide+FC-Cidal showed comparable normalisation to Rifaximin at 4 weeks."
+   - "Active compounds: berberine (antimicrobial), oregano and thyme essential oils, allicin-derivative herbal blends."
+   - "Reinoculation literature is observational rather than RCT-validated for the SIBO-specific indication."
+
+4. CAUTIONS BOX (~12%) — Pale pink background, red left-stripe. "CAUTIONS AND INTERACTIONS" heading. Body: "Berberine lowers blood sugar — caution with diabetic medication. Oregano oil and thyme interact with anticoagulants and may lower blood pressure. Candibactin AR is contraindicated in pregnancy (substantial thyme and oregano content). Practitioner-channel commercial dynamics — Metagenics and Biotics Research supplements are sold via clinician referral with revenue share. Siebecker biphasic diet materials are her own commercial channel; the information is sound but the relationship is structural."
+
+5. FOOTER (~5%) — Thin rule above. Small constellation mark on left. Centre "PATTERN ATLAS — EDUCATIONAL. NOT MEDICAL ADVICE. CONSULT YOUR DOCTOR." Right "patternatlas.press/sibo".
+
+CRITICAL: every word, number, brand name rendered CORRECTLY. "Candibactin AR", "Candibactin BR", "Dysbiocide", "FC-Cidal", "Saccharomyces boulardii", "Bacillus", "Chedid 2014", "Siebecker", "Metagenics", "berberine" must be correct.
+
+Format: A4 portrait, edge-to-edge, ready to print.

@@ -39,3 +39,7 @@ products/*/state/heartbeat.json
 *.swp
 .tsbuildinfo
 next-env.d.ts
+.gstack/
+
+# Generated catalogue dashboard (rebuild: node tools/dashboard.mjs)
+/dashboard.html

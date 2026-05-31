@@ -1,0 +1,30 @@
+A printable A4 portrait infographic poster (1:1.414 aspect ratio), designed as a horizontal timeline-led step poster. A timeline runs across three diagnostic investigation steps. Each step sits on the timeline with its own supporting Kurzgesagt-style diagram.
+
+Style: editorial Kurzgesagt infographic — flat 2D illustration, vibrant flat colour fields, gentle gradients, clean confident typography, generous whitespace, vector-style.
+
+Brand palette: cream paper background (hex #FBF8F1), deep ink navy (hex #0E1B2C), rust/terracotta (hex #C2532F), warm golden yellow (hex #D9A23A), sage teal (hex #4A7C7E). Typography: clean sans-serif throughout, all text crisp.
+
+LAYOUT:
+
+1. TOP BAND (~8%) — Small rust label "PATTERN 3 OF 10" in widely letter-spaced small-caps. Large bold dark-navy serif "It wasn't SIBO" on one line, smaller italic "(or it wasn't only SIBO)" on second line.
+
+2. TIMELINE GRAPHIC (~55%) — Horizontal timeline bar across full width, segmented into three coloured zones representing the three investigations (week 0 to week 8). Week markers (0, 2, 5, 8). Above each zone, a Kurzgesagt-style icon: a friendly blood-test vial above rust; a stylised thyroid-shape (bow-tie / butterfly silhouette) above golden; a wireless capsule above sage. NO TEXT, numbers, or labels on any icon. Below each zone:
+
+   Below rust zone: "TEST 1 · POST-INFECTIOUS IBS" small-caps in rust, "IBS-Smart panel" in bold dark-navy, "Anti-vinculin and anti-CdtB antibodies, single blood draw. Identifies autoimmune motility dysfunction following past food poisoning. Pimentel anti-vinculin work."
+
+   Below golden zone: "TEST 2 · THYROID" small-caps in golden, "Full thyroid panel" in bold dark-navy, "TSH plus free T3, free T4, reverse T3, TPO and thyroglobulin antibodies. TSH alone misses Hashimoto's and T3 conversion impairment."
+
+   Below sage zone: "TEST 3 · MOTILITY" small-caps in teal, "Gastric emptying study or SmartPill" in bold dark-navy, "Identifies gastroparesis or colonic inertia driving recurrent overgrowth. Standard motility-clinic protocols."
+
+3. RESEARCH BOX (~15%) — Pale blue-grey background, rust left-stripe. "WHAT THE RESEARCH SAYS" heading. Three bullets:
+   - "Post-infectious autoimmune motility (anti-vinculin positive) is a documented driver in many 'refractory SIBO' cases (Pimentel et al.)."
+   - "Hashimoto's-driven motility slowing is well-established outside the SIBO literature; standard TSH-only testing misses it."
+   - "Gastroparesis-SIBO overlap is documented; gastric emptying scintigraphy is the gold-standard test."
+
+4. CAUTIONS BOX (~12%) — Pale pink background, red left-stripe. "CAUTIONS AND INTERACTIONS" heading. Body: "Diagnostic over-testing is the failure mode of this pattern. Patients can collect specialised tests faster than they integrate them. Pursue hypothesis-driven workup rather than every available functional-medicine panel. Some private SIBO-adjacent tests (heavy metal hair analyses, certain 'gut microbiome' panels, organic acids tests) have unclear validation. Spend money on validated tests first. Working with a clinician willing to order outside-the-standard tests is the unlock."
+
+5. FOOTER (~5%) — Thin rule above. Small constellation mark on left. Centre "PATTERN ATLAS — EDUCATIONAL. NOT MEDICAL ADVICE. CONSULT YOUR DOCTOR." Right "patternatlas.press/sibo".
+
+CRITICAL: every word, number, brand name rendered CORRECTLY. No misspellings. "IBS-Smart", "anti-vinculin", "anti-CdtB", "TSH", "TPO", "thyroglobulin", "Hashimoto's", "Pimentel", "SmartPill", "scintigraphy" must be correct.
+
+Format: A4 portrait, edge-to-edge, ready to print.
