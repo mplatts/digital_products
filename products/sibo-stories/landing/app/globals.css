@@ -1,0 +1,51 @@
+@import "tailwindcss";
+
+@theme {
+  /* Pattern Atlas brand: deep ink #0E1B2C foreground on a soft cream field.
+     SIBO accent = rust/terracotta #C2532F (shared/template.typ accents.sibo). */
+  --color-background: oklch(0.98 0.008 80);
+  --color-foreground: oklch(0.22 0.03 250);
+  --color-muted: oklch(0.94 0.012 80);
+  --color-muted-foreground: oklch(0.46 0.02 70);
+  --color-accent: #c2532f;
+  --color-accent-foreground: oklch(0.99 0 0);
+  --color-border: oklch(0.88 0.012 80);
+  --color-ring: #c2532f;
+
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-serif: "Source Serif Pro", ui-serif, Georgia, serif;
+
+  --radius: 0.625rem;
+
+  --shadow-card: 0 1px 2px 0 rgb(0 0 0 / 0.04), 0 1px 3px 0 rgb(0 0 0 / 0.06);
+}
+
+@layer base {
+  html {
+    -webkit-text-size-adjust: 100%;
+    text-rendering: optimizeLegibility;
+  }
+
+  body {
+    background-color: var(--color-background);
+    color: var(--color-foreground);
+    font-family: var(--font-sans);
+    line-height: 1.6;
+  }
+
+  ::selection {
+    background: var(--color-accent);
+    color: var(--color-accent-foreground);
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--color-ring);
+    outline-offset: 2px;
+  }
+}
+
+@layer components {
+  .prose-narrow {
+    max-width: 65ch;
+  }
+}

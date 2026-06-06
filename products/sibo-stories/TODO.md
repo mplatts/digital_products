@@ -8,7 +8,7 @@ state: active
 short: SIBO
 title: The SIBO Pattern Atlas
 accent: #C2532F
-stages: research:active draft:active produce:active funnel:todo tracking:todo launch:todo
+stages: research:active draft:active produce:active funnel:active tracking:todo launch:todo
 ship: 8-12 weeks part-time (v1)
 -->
 <!-- The block above feeds tools/dashboard.mjs. Update the stage states when a stage starts/finishes. -->
@@ -16,7 +16,7 @@ ship: 8-12 weeks part-time (v1)
 
 ## Status
 
-- **Phase:** **v2 restructure essentially complete (2026-05-31).** Chapters restructured + citations fact-checked and corrected + unlocks/epilogue shortened + full v2 poster pack (7) built. Remaining v2 loose ends are small (see Current focus). Next major phase: brand infra + landing page.
+- **Phase:** **Funnel started (2026-06-06).** Lead-capture landing page scaffolded, themed, compliance-clean, builds + renders clean (desktop + mobile). v2 book restructure essentially complete (2026-05-31): chapters restructured + citations fact-checked + posters built. **Next:** wire Resend + PostHog so the page can collect real signups (the GATE — see Landing section), then produce the free Recovery Map 1-pager. Open conflict flagged: landing says "ten paths" but the book is now 7 chapters (see Landing section).
 - **2026-05-31 session — done:** (1) fact-checked Protocol 2 citations, fixed **6 fabricated/garbled claims** in preview.typ (Lazzini→Giacosa attribution, ginger is a 5-HT3 *antagonist* not agonist, artichoke is choleretic not prokinetic, Pimentel 2009 not 2016, deleted unsupported "60–80% relapse" → Lauritano 2008 28%/44%, **deleted LDN "anti-archaeal" claim** — no peer-reviewed support); (2) created [`research/citations.md`](research/citations.md) (Phase 4 partial — Protocol 2 fully cited); (3) shortened Unlocks U1/U2 + Epilogue (narrative compressed, all **v2 "Pattern N" vocab leaks fixed**); (4) built the **full v2 poster pack** — 2 new (Antimicrobial 3-door, Motility 5-rung ladder) + 5 regenerated carry-overs, all text-QA'd, v1 archived to `posters/archive/v1/`, bundled as `posters/sibo-poster-pack.pdf`. preview.pdf recompiles clean at 72pp.
 - **⚠ Tooling blocker:** `OPENAI_API_KEY` is **absent from `.env.local`** — the `gpt-image-2` pipeline is dead. Posters were generated via the **nanobanana MCP (Gemini 3 Pro Image, Pro tier)**, which self-authenticates and rendered text more reliably than gpt-image. Decision needed: restore the OpenAI key, or commit to nanobanana as the image generator (update FORMAT.md tooling + `tools/` accordingly).
 - **Catalogue position:** book #1 (active production)
@@ -184,14 +184,19 @@ v1 generated 10 phenotype-pattern posters. v2 needs 5 protocol posters + 2 unloc
 
 ## Landing page / funnel (`products/sibo-stories/landing/`)
 
-- [ ] Scaffold Next.js App Router app (mirror acid-reflux-ebook layout)
-- [ ] Hero — primary hook angle "Ten paths to SIBO recovery, ranked by what's actually working"
-- [ ] Methodology section (what's in the book, the ranked-by-evidence frame)
-- [ ] Lead-magnet opt-in: "SIBO Recovery Map" (the 1-pager)
-- [ ] Embed preview PDF download / "look inside" link
-- [ ] Pricing block + Stripe Checkout integration
-- [ ] Refund policy + disclaimers (per [`COMPLIANCE.md`](COMPLIANCE.md))
-- [ ] Vercel deploy + verify LCP <1.8s, CLS <0.05
+**Scaffolded 2026-06-06 as a pre-launch LEAD-CAPTURE page** (not a buy page — the atlas isn't shipped; standing up a $27 checkout for a non-existent product = refunds/chargebacks). Mirrors the acid-reflux app. Single CTA = free SIBO Recovery Map opt-in. Commerce + loop code carried over but **dormant**. Typechecks + builds clean; rendered + verified at desktop + mobile. Lead API degrades gracefully (returns ok, logs the signup) when Resend/PostHog aren't wired. See [`landing/SETUP.md`](landing/SETUP.md) for the ship order.
+
+- [x] Scaffold Next.js App Router app (mirror acid-reflux-ebook layout)
+- [x] Hero — primary hook angle "Ten paths out of SIBO, ranked by what's actually working" (+ alt research-arbitrage variant in `copy.ts`, wired to the PostHog `landing_variant` flag)
+- [x] Methodology / social-proof line (composite framing, the ranked-by-evidence frame)
+- [x] Lead-magnet opt-in: "SIBO Recovery Map" (the 1-pager) — the single conversion
+- [x] Re-theme to SIBO rust accent `#C2532F` + brand ink; metadata, FAQ, footer all SIBO + compliance-clean (no drug names in hero, composite disclosure, doctor framing)
+- [x] Refund / privacy / terms pages adapted; contact → hello@patternatlas.press
+- [ ] **GATE before any paid traffic:** wire Resend (map delivery) + PostHog (lead store + variant flag) + `CRON_SECRET` (download HMAC). Until then leads are log-only. See SETUP.md ship order.
+- [ ] Produce the actual "SIBO Recovery Map" 1-pager PDF (the magnet) → upload to Blob `lead-magnet/sibo-recovery-map.pdf`. **Blocked on:** OPENAI_API_KEY absent / nanobanana decision (see Status), and the locked 10-path list.
+- [ ] Vercel deploy (`vercel link` in `landing/`) + verify LCP <1.8s, CLS <0.05
+- [ ] Decide: keep "ten paths" public-facing vs the v2 internal "5 protocols + 2 unlocks + epilogue" structure. The landing currently says "ten paths" (the original hook); v2 restructured the book to 7 chapters. **The map/landing count and the book count must agree before launch.**
+- [ ] When the atlas ships: un-dormant commerce (Stripe per SETUP.md §2, wire PurchaseCTA back into `page.tsx`, set price $27/$39), re-add `crons` block to `vercel.json` for the loop
 
 ## Email (`products/sibo-stories/email/`)
 
